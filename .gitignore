@@ -1,0 +1,38 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+character_profiles.json
+
+# Cache and logs
+scraper_cache/
+*.log
+*.cache
+scraper.log
+
+# Large data files (optional - uncomment if you don't want to commit these)
+# user_profiles.json
+# user_messages_*.json
+# match_results.json
+# character_web_data.json
