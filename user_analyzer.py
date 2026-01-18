@@ -64,7 +64,61 @@ class UserAnalyzer:
         self.max_retries = 3
         self.retry_delay_base = 2.0  # base delay for exponential backoff
     
-    def analyze_user(self, username: str, messages: List[str], max_messages: int = 100) -> Dict:
+    def clean_messages_for_analysis(self, username: str, messages: List[str]) -> List[str]:
+        """
+        Clean messages to remove user's own name and WhatsApp artifacts.
+        
+        Args:
+            username: Name of the user
+            messages: List of message strings
+            
+        Returns:
+            List of cleaned messages
+        """
+        cleaned_messages = []
+        
+        # Extract name variations (e.g., "Arnav Garg IITD" -> ["Arnav", "Garg", "Arnav Garg"])
+        name_parts = username.split()
+        name_variations = []
+        if len(name_parts) >= 1:
+            name_variations.append(name_parts[0])  # First name
+        if len(name_parts) >= 2:
+            name_variations.append(' '.join(name_parts[:2]))  # First + Last
+        name_variations.append(username)  # Full name
+        # Add IITD variations
+        if 'IITD' in username:
+            name_variations.extend([n.replace(' IITD', '') for n in name_variations if 'IITD' in n])
+        
+        # WhatsApp timestamp/username pattern: [DD/MM/YY, HH:MM:SS AM/PM] Username: ...
+        whatsapp_pattern = re.compile(
+            r'\[?\d{1,2}/\d{1,2}/\d{2,4},\s*\d{1,2}:\d{2}:\d{2}\s*(?:AM|PM)\]\s*[^:]+:\s*',
+            re.IGNORECASE
+        )
+        
+        for message in messages:
+            # Remove WhatsApp timestamp/username patterns
+            cleaned = whatsapp_pattern.sub('', message)
+            
+            # Remove user's own name variations (case-insensitive)
+            for name_var in name_variations:
+                if name_var and len(name_var) > 2:  # Only remove names longer than 2 chars
+                    # Word boundary regex to match whole words only
+                    pattern = r'\b' + re.escape(name_var) + r'\b'
+                    cleaned = re.sub(pattern, '', cleaned, flags=re.IGNORECASE)
+            
+            # Remove "POLL: ... OPTION: Username" patterns (remove user's name from poll options)
+            cleaned = re.sub(rf'OPTION:\s*{re.escape(username)}[^\]]*', '', cleaned, flags=re.IGNORECASE)
+            
+            # Clean up extra whitespace
+            cleaned = re.sub(r'\s+', ' ', cleaned).strip()
+            
+            # Only add if message still has meaningful content (at least 3 characters)
+            if cleaned and len(cleaned) >= 3:
+                cleaned_messages.append(cleaned)
+        
+        return cleaned_messages
+    
+    def analyze_user(self, username: str, messages: List[str], max_messages: int = 250) -> Dict:
         """
         Analyze a user's communication style using GPT API.
         
@@ -76,15 +130,22 @@ class UserAnalyzer:
         Returns:
             Dictionary with personality scores and justifications
         """
-        logger.info(f"Analyzing user: {username}")
+        logger.info(f"Analyzing user: {username} ({len(messages)} messages available)")
         
-        # Limit messages to avoid token limits
-        if len(messages) > max_messages:
-            logger.info(f"Limiting to {max_messages} messages (from {len(messages)}) for {username}")
-            messages = messages[:max_messages]
+        # Clean messages to remove user's own name and WhatsApp artifacts
+        cleaned_messages = self.clean_messages_for_analysis(username, messages)
+        logger.info(f"After cleaning: {len(cleaned_messages)} messages for {username}")
+        
+        if not cleaned_messages:
+            raise ValueError(f"No valid messages found for {username} after cleaning")
+        
+        # Limit messages to avoid token limits, but increase sample size
+        if len(cleaned_messages) > max_messages:
+            logger.info(f"Limiting to {max_messages} messages (from {len(cleaned_messages)}) for {username}")
+            cleaned_messages = cleaned_messages[:max_messages]
         
         # Combine messages into text
-        combined_text = "\n\n".join([f"[Message {i+1}] {msg}" for i, msg in enumerate(messages)])
+        combined_text = "\n\n".join([f"[Message {i+1}] {msg}" for i, msg in enumerate(cleaned_messages)])
         
         # Create the prompt (same as character analysis)
         prompt = self._create_analysis_prompt(username, combined_text)

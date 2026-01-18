@@ -268,7 +268,7 @@ class WhatsAppParser:
     
     def clean_text(self, text: str) -> str:
         """
-        Clean text by removing fillers, URLs, etc.
+        Clean text by removing fillers, URLs, WhatsApp artifacts, etc.
         
         Args:
             text: Raw text to clean
@@ -277,6 +277,20 @@ class WhatsAppParser:
             Cleaned text
         """
         cleaned = text
+        
+        # Remove WhatsApp timestamp/username patterns first: [DD/MM/YY, HH:MM:SS AM/PM] Username: ...
+        whatsapp_pattern = re.compile(
+            r'\[?\d{1,2}/\d{1,2}/\d{2,4},\s*\d{1,2}:\d{2}:\d{2}\s*(?:AM|PM)\]\s*[^:]+:\s*',
+            re.IGNORECASE
+        )
+        cleaned = whatsapp_pattern.sub('', cleaned)
+        
+        # Remove "POLL:" and "OPTION:" artifacts but keep the content
+        cleaned = re.sub(r'POLL:\s*', '', cleaned, flags=re.IGNORECASE)
+        cleaned = re.sub(r'OPTION:\s*', '', cleaned, flags=re.IGNORECASE)
+        
+        # Remove special WhatsApp markers
+        cleaned = re.sub(r'[\u200E\u200F]', '', cleaned)  # Remove left-to-right/right-to-left marks
         
         # Remove URLs
         cleaned = self.URL_PATTERN.sub('', cleaned)

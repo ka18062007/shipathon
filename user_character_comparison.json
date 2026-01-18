@@ -1,135 +1,135 @@
 {
   "Malai-ए-Maatrabhoomi": {
-    "best_match_character": "CAPTAIN",
+    "best_match_character": "MEDICAL STAFF",
     "similarity_score": 9.25,
     "user_scores": {
       "humor": 0,
-      "logic": 7,
-      "optimism": 4,
+      "logic": 6,
+      "optimism": 3,
       "rebelliousness": 0,
-      "emotional_expression": 0,
-      "confidence": 7,
-      "verbosity": 2,
-      "formality": 7
-    },
-    "character_scores": {
-      "humor": 0,
-      "logic": 8,
-      "optimism": 4,
-      "rebelliousness": 1,
-      "emotional_expression": 2,
-      "confidence": 8,
-      "verbosity": 3,
-      "formality": 7
-    }
-  },
-  "Arnav Garg IITD": {
-    "best_match_character": "DUBEY",
-    "similarity_score": 9.25,
-    "user_scores": {
-      "humor": 6,
-      "logic": 5,
-      "optimism": 5,
-      "rebelliousness": 3,
-      "emotional_expression": 5,
-      "confidence": 7,
-      "verbosity": 5,
-      "formality": 9
-    },
-    "character_scores": {
-      "humor": 6,
-      "logic": 8,
-      "optimism": 4,
-      "rebelliousness": 2,
-      "emotional_expression": 5,
-      "confidence": 7,
-      "verbosity": 6,
-      "formality": 9
-    }
-  },
-  "Amogh": {
-    "best_match_character": "FARHAN’S FATHER",
-    "similarity_score": 8.88,
-    "user_scores": {
-      "humor": 4,
-      "logic": 8,
-      "optimism": 5,
-      "rebelliousness": 3,
-      "emotional_expression": 5,
+      "emotional_expression": 1,
       "confidence": 6,
-      "verbosity": 7,
-      "formality": 2
+      "verbosity": 2,
+      "formality": 5
     },
     "character_scores": {
       "humor": 1,
-      "logic": 8,
-      "optimism": 5,
-      "rebelliousness": 2,
-      "emotional_expression": 7,
-      "confidence": 7,
-      "verbosity": 7,
-      "formality": 4
-    }
-  },
-  "Pranava IITD": {
-    "best_match_character": "SOONI",
-    "similarity_score": 9.25,
-    "user_scores": {
-      "humor": 6,
-      "logic": 6,
-      "optimism": 4,
-      "rebelliousness": 2,
-      "emotional_expression": 8,
-      "confidence": 7,
-      "verbosity": 7,
-      "formality": 2
-    },
-    "character_scores": {
-      "humor": 6,
-      "logic": 4,
+      "logic": 5,
       "optimism": 3,
       "rebelliousness": 2,
-      "emotional_expression": 8,
-      "confidence": 7,
-      "verbosity": 4,
-      "formality": 2
+      "emotional_expression": 3,
+      "confidence": 6,
+      "verbosity": 2,
+      "formality": 5
     }
   },
-  "Diya IITD": {
-    "best_match_character": "FARHAN",
-    "similarity_score": 8.62,
+  "Arnav Garg IITD": {
+    "best_match_character": "PBS 3 – AAL IZZ WELL",
+    "similarity_score": 9.0,
     "user_scores": {
-      "humor": 7,
+      "humor": 6,
       "logic": 6,
-      "optimism": 4,
-      "rebelliousness": 6,
+      "optimism": 6,
+      "rebelliousness": 3,
       "emotional_expression": 8,
       "confidence": 6,
       "verbosity": 9,
       "formality": 2
     },
     "character_scores": {
-      "humor": 5,
-      "logic": 6,
-      "optimism": 9,
-      "rebelliousness": 7,
-      "emotional_expression": 8,
+      "humor": 9,
+      "logic": 4,
+      "optimism": 7,
+      "rebelliousness": 2,
+      "emotional_expression": 7,
       "confidence": 6,
+      "verbosity": 9,
+      "formality": 2
+    }
+  },
+  "Amogh": {
+    "best_match_character": "PBS 3 – AAL IZZ WELL",
+    "similarity_score": 8.75,
+    "user_scores": {
+      "humor": 7,
+      "logic": 6,
+      "optimism": 5,
+      "rebelliousness": 4,
+      "emotional_expression": 8,
+      "confidence": 7,
+      "verbosity": 9,
+      "formality": 2
+    },
+    "character_scores": {
+      "humor": 9,
+      "logic": 4,
+      "optimism": 7,
+      "rebelliousness": 2,
+      "emotional_expression": 7,
+      "confidence": 6,
+      "verbosity": 9,
+      "formality": 2
+    }
+  },
+  "Pranava IITD": {
+    "best_match_character": "RAJU",
+    "similarity_score": 8.62,
+    "user_scores": {
+      "humor": 8,
+      "logic": 6,
+      "optimism": 4,
+      "rebelliousness": 5,
+      "emotional_expression": 9,
+      "confidence": 8,
+      "verbosity": 9,
+      "formality": 2
+    },
+    "character_scores": {
+      "humor": 8,
+      "logic": 6,
+      "optimism": 7,
+      "rebelliousness": 8,
+      "emotional_expression": 7,
+      "confidence": 8,
+      "verbosity": 7,
+      "formality": 3
+    }
+  },
+  "Diya IITD": {
+    "best_match_character": "RAJU",
+    "similarity_score": 8.88,
+    "user_scores": {
+      "humor": 9,
+      "logic": 6,
+      "optimism": 5,
+      "rebelliousness": 7,
+      "emotional_expression": 9,
+      "confidence": 7,
       "verbosity": 8,
-      "formality": 4
+      "formality": 2
+    },
+    "character_scores": {
+      "humor": 8,
+      "logic": 6,
+      "optimism": 7,
+      "rebelliousness": 8,
+      "emotional_expression": 7,
+      "confidence": 8,
+      "verbosity": 7,
+      "formality": 3
     }
   },
   "Shaurya Priyam IITD": {
     "best_match_character": "REAL RANCHO",
-    "similarity_score": 9.0,
+    "similarity_score": 8.88,
     "user_scores": {
-      "humor": 7,
-      "logic": 6,
-      "optimism": 6,
-      "rebelliousness": 4,
-      "emotional_expression": 6,
-      "confidence": 7,
-      "verbosity": 8,
+      "humor": 6,
+      "logic": 7,
+      "optimism": 5,
+      "rebelliousness": 5,
+      "emotional_expression": 7,
+      "confidence": 6,
+      "verbosity": 7,
       "formality": 2
     },
     "character_scores": {
@@ -144,160 +144,136 @@
     }
   },
   "Jitya Bansal IITD": {
-    "best_match_character": "MILLMETER",
-    "similarity_score": 9.38,
+    "best_match_character": "KAMMO",
+    "similarity_score": 9.0,
     "user_scores": {
       "humor": 3,
-      "logic": 4,
-      "optimism": 6,
-      "rebelliousness": 2,
+      "logic": 6,
+      "optimism": 5,
+      "rebelliousness": 1,
       "emotional_expression": 4,
       "confidence": 6,
-      "verbosity": 4,
-      "formality": 3
+      "verbosity": 6,
+      "formality": 1
     },
     "character_scores": {
-      "humor": 2,
+      "humor": 4,
       "logic": 5,
-      "optimism": 6,
+      "optimism": 4,
       "rebelliousness": 1,
       "emotional_expression": 3,
-      "confidence": 5,
-      "verbosity": 4,
-      "formality": 3
+      "confidence": 6,
+      "verbosity": 3,
+      "formality": 2
     }
   },
   "Duke Jain IITD": {
-    "best_match_character": "CLERK",
-    "similarity_score": 9.5,
+    "best_match_character": "SUV.",
+    "similarity_score": 9.38,
     "user_scores": {
       "humor": 0,
-      "logic": 3,
-      "optimism": 4,
-      "rebelliousness": 0,
-      "emotional_expression": 2,
-      "confidence": 3,
-      "verbosity": 2,
+      "logic": 4,
+      "optimism": 2,
+      "rebelliousness": 1,
+      "emotional_expression": 1,
+      "confidence": 2,
+      "verbosity": 1,
       "formality": 2
     },
     "character_scores": {
       "humor": 1,
-      "logic": 3,
-      "optimism": 5,
+      "logic": 1,
+      "optimism": 1,
       "rebelliousness": 1,
-      "emotional_expression": 2,
-      "confidence": 3,
-      "verbosity": 2,
-      "formality": 3
+      "emotional_expression": 1,
+      "confidence": 2,
+      "verbosity": 1,
+      "formality": 2
     }
   },
   "Aarohan Dutta IITD": {
-    "best_match_character": "PROFESSOR POTDAR",
-    "similarity_score": 8.88,
+    "best_match_character": "RAJU",
+    "similarity_score": 8.75,
     "user_scores": {
       "humor": 8,
-      "logic": 7,
-      "optimism": 4,
-      "rebelliousness": 6,
-      "emotional_expression": 7,
+      "logic": 6,
+      "optimism": 5,
+      "rebelliousness": 5,
+      "emotional_expression": 6,
       "confidence": 7,
       "verbosity": 9,
       "formality": 2
     },
     "character_scores": {
       "humor": 8,
-      "logic": 8,
-      "optimism": 4,
-      "rebelliousness": 6,
-      "emotional_expression": 6,
-      "confidence": 9,
-      "verbosity": 5,
+      "logic": 6,
+      "optimism": 7,
+      "rebelliousness": 8,
+      "emotional_expression": 7,
+      "confidence": 8,
+      "verbosity": 7,
       "formality": 3
     }
   },
   "Trisha Biswal IITD": {
-    "best_match_character": "STUDENT 1",
-    "similarity_score": 9.25,
+    "best_match_character": "KID 1",
+    "similarity_score": 8.88,
     "user_scores": {
-      "humor": 6,
-      "logic": 3,
+      "humor": 3,
+      "logic": 7,
       "optimism": 4,
-      "rebelliousness": 2,
-      "emotional_expression": 3,
-      "confidence": 4,
-      "verbosity": 4,
-      "formality": 2
+      "rebelliousness": 7,
+      "emotional_expression": 7,
+      "confidence": 7,
+      "verbosity": 6,
+      "formality": 3
     },
     "character_scores": {
-      "humor": 5,
-      "logic": 2,
+      "humor": 3,
+      "logic": 4,
       "optimism": 4,
-      "rebelliousness": 1,
-      "emotional_expression": 3,
-      "confidence": 4,
+      "rebelliousness": 5,
+      "emotional_expression": 6,
+      "confidence": 7,
       "verbosity": 3,
-      "formality": 4
+      "formality": 3
     }
   },
   "~keshav": {
-    "best_match_character": "MANMOHAN, AKA MILLIMETER,",
+    "best_match_character": "FARHAN’S MOTHER",
     "similarity_score": 9.0,
     "user_scores": {
       "humor": 3,
-      "logic": 5,
-      "optimism": 5,
+      "logic": 6,
+      "optimism": 4,
       "rebelliousness": 2,
-      "emotional_expression": 5,
+      "emotional_expression": 6,
       "confidence": 6,
-      "verbosity": 6,
+      "verbosity": 7,
       "formality": 2
     },
     "character_scores": {
-      "humor": 3,
-      "logic": 5,
-      "optimism": 4,
-      "rebelliousness": 5,
-      "emotional_expression": 4,
-      "confidence": 6,
-      "verbosity": 4,
+      "humor": 2,
+      "logic": 6,
+      "optimism": 5,
+      "rebelliousness": 2,
+      "emotional_expression": 6,
+      "confidence": 7,
+      "verbosity": 3,
       "formality": 3
     }
   },
   "Ojasvi IITD": {
-    "best_match_character": "FARHAN / RANCHO",
-    "similarity_score": 8.75,
-    "user_scores": {
-      "humor": 5,
-      "logic": 4,
-      "optimism": 5,
-      "rebelliousness": 5,
-      "emotional_expression": 5,
-      "confidence": 6,
-      "verbosity": 3,
-      "formality": 9
-    },
-    "character_scores": {
-      "humor": 7,
-      "logic": 5,
-      "optimism": 5,
-      "rebelliousness": 4,
-      "emotional_expression": 6,
-      "confidence": 7,
-      "verbosity": 3,
-      "formality": 5
-    }
-  },
-  "Sanjana Dagar IITD": {
     "best_match_character": "RAJU / FARHAN",
     "similarity_score": 9.0,
     "user_scores": {
-      "humor": 3,
-      "logic": 6,
+      "humor": 6,
+      "logic": 3,
       "optimism": 5,
       "rebelliousness": 4,
-      "emotional_expression": 8,
-      "confidence": 6,
-      "verbosity": 8,
+      "emotional_expression": 6,
+      "confidence": 5,
+      "verbosity": 5,
       "formality": 2
     },
     "character_scores": {
@@ -309,18 +285,42 @@
       "confidence": 5,
       "verbosity": 3,
       "formality": 2
+    }
+  },
+  "Sanjana Dagar IITD": {
+    "best_match_character": "REAL RANCHO",
+    "similarity_score": 8.88,
+    "user_scores": {
+      "humor": 6,
+      "logic": 7,
+      "optimism": 5,
+      "rebelliousness": 3,
+      "emotional_expression": 6,
+      "confidence": 6,
+      "verbosity": 7,
+      "formality": 3
+    },
+    "character_scores": {
+      "humor": 7,
+      "logic": 7,
+      "optimism": 8,
+      "rebelliousness": 5,
+      "emotional_expression": 6,
+      "confidence": 9,
+      "verbosity": 7,
+      "formality": 3
     }
   },
   "Ojaswi Gupta  IITD": {
     "best_match_character": "RANCHO RANCHO",
-    "similarity_score": 9.25,
+    "similarity_score": 9.5,
     "user_scores": {
       "humor": 3,
-      "logic": 5,
-      "optimism": 8,
+      "logic": 4,
+      "optimism": 7,
       "rebelliousness": 1,
-      "emotional_expression": 7,
-      "confidence": 5,
+      "emotional_expression": 6,
+      "confidence": 6,
       "verbosity": 3,
       "formality": 2
     },

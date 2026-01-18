@@ -1,7 +1,926 @@
 {
   "movie_title": "3 Idiots",
-  "scrape_date": "2026-01-18T00:23:15.970379",
-  "characters": {},
+  "scrape_date": "2026-01-18T13:32:52.197061",
+  "characters": {
+    "Girl at Notice Board with Chatur": {
+      "actor": "Smriti",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Doctor in Ambulance with Raju": {
+      "actor": "Kishor Patil",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Ranchoddas' Servant": {
+      "actor": "Rohitash Gaud",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Airline Ground Staff 1": {
+      "actor": "Annapurna Kaul",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Peanut Vendor at Shimla": {
+      "actor": "Sanjay Sood",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Raju's Father": {
+      "actor": "Mukund Bhatt",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Manager": {
+      "actor": "Bharat Jha",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Govind": {
+      "actor": "Rajendra Patwardhan",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [
+        "Rancho: Sir, why this seating according to rank?\nViru Sahastrabudhhe: Any problem with that?\nRancho: Yes, this grading system is like a caste system. A-graders: Kings, C-graders: Slaves. It's not nice, sir.\nViru Sahastrabudhhe: You have a better idea?\nRancho: Yes. Results should not be displayed at all. Why publicise someone's flaws? If your iron count is low, will the doctor prescribe tonic or air your report on TV? You see, sir?\nViru Sahastrabudhhe: So basically, what you're saying is, I should personally go to each student's room and whisper in their ears: \"You have come first\", \"You're second\", \"Oh, I'm so sorry, you have failed\".\nRancho: No sir, I mean grades create a divide. I've topped so I'm next to you. My pals came last, they're in the back corner.\nViru Sahastrabudhhe: At least they're in the corner. More time with you, and they'll be out of the photo. They will neither pass, nor get a job.\nRancho: They'll get jobs, sir. There must be some firm that...\n[Looking at Chatur]\nRancho: prefer humans to machines. They'll get jobs. I guarantee.\nViru Sahastrabudhhe: You guarantee it?\nRancho: Bet, sir?\nViru Sahastrabudhhe: Govind!\nGovind: Yes, sir?\nViru Sahastrabudhhe: [Pointing at Raju and Farhan] Even if one of them gets a job in campus interviews... shave off my moustache.\nGovind: [Shocked]\nRancho: [Shocked] Sir!\nViru Sahastrabudhhe: Happy?\nRancho: Happy, sir.\n•"
+      ],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": "IMDb Quotes: Rancho: Sir, why this seating according to rank?\nViru Sahastrabudhhe: Any problem with that?\nRancho: Yes, this grading system is like a caste system. A-graders: Kings, C-graders: Slaves. It's not nice, sir.\nViru Sahastrabudhhe: You have a better idea?\nRancho: Yes. Results should not be displayed at all. Why publicise someone's flaws? If your iron count is low, will the doctor prescribe tonic or air your report on TV? You see, sir?\nViru Sahastrabudhhe: So basically, what you're saying is, I should personally go to each student's room and whisper in their ears: \"You have come first\", \"You're second\", \"Oh, I'm so sorry, you have failed\".\nRancho: No sir, I mean grades create a divide. I've topped so I'm next to you. My pals came last, they're in the back corner.\nViru Sahastrabudhhe: At least they're in the corner. More time with you, and they'll be out of the photo. They will neither pass, nor get a job.\nRancho: They'll get jobs, sir. There must be some firm that...\n[Looking at Chatur]\nRancho: prefer humans to machines. They'll get jobs. I guarantee.\nViru Sahastrabudhhe: You guarantee it?\nRancho: Bet, sir?\nViru Sahastrabudhhe: Govind!\nGovind: Yes, sir?\nViru Sahastrabudhhe: [Pointing at Raju and Farhan] Even if one of them gets a job in campus interviews... shave off my moustache.\nGovind: [Shocked]\nRancho: [Shocked] Sir!\nViru Sahastrabudhhe: Happy?\nRancho: Happy, sir.\n•"
+    },
+    "Mona's Husband": {
+      "actor": "Dinesh Kumar",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Ragging Senior 2": {
+      "actor": "Hitesh Tak",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Raju's Wife": {
+      "actor": "Meghna Bhalla",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Suhas Tandon": {
+      "actor": "Olivier Lafont",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [
+        "Rancho: [At Pia's sister's wedding] Hi.\nPia V. Sahastrabudhhe: [a little surprised, as she doesn't know him] Hello.\nRancho: I have a free advice, would you try?\nPia V. Sahastrabudhhe: [Still smiling] What?\nRancho: [Takes her drink away] Let me hold this first, else you may later throw it on me. Leave this guy.\n[Points at his fiancee]\nPia V. Sahastrabudhhe: [Now angry] What?\nSuhas: [Meanwhile her Fiancee, speaking to somebody else a little far away] Look at this coat. Yes, its quite costly, 50K.\nRancho: Look at him. He is a moving price tag! He will always keep you reminding of price of every single object he bought. Your life will become a supermarket!\nPia V. Sahastrabudhhe: [Extremely angry] Excuse me. Who the hell are you? You don't know anything about him.\nRancho: Oh, you need a demonstration! Okay, watch me, he will tell his shoe's price in a second, without anybody even asking him!\n[He pushed a waiter, who was carrying a green gooey chutney. The chutney fell on Suhas's shoe]\nSuhas: [shouting] You idiot! What the hell! This shoe cost me 10K!\n•"
+      ],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": "IMDb Quotes: Rancho: [At Pia's sister's wedding] Hi.\nPia V. Sahastrabudhhe: [a little surprised, as she doesn't know him] Hello.\nRancho: I have a free advice, would you try?\nPia V. Sahastrabudhhe: [Still smiling] What?\nRancho: [Takes her drink away] Let me hold this first, else you may later throw it on me. Leave this guy.\n[Points at his fiancee]\nPia V. Sahastrabudhhe: [Now angry] What?\nSuhas: [Meanwhile her Fiancee, speaking to somebody else a little far away] Look at this coat. Yes, its quite costly, 50K.\nRancho: Look at him. He is a moving price tag! He will always keep you reminding of price of every single object he bought. Your life will become a supermarket!\nPia V. Sahastrabudhhe: [Extremely angry] Excuse me. Who the hell are you? You don't know anything about him.\nRancho: Oh, you need a demonstration! Okay, watch me, he will tell his shoe's price in a second, without anybody even asking him!\n[He pushed a waiter, who was carrying a green gooey chutney. The chutney fell on Suhas's shoe]\nSuhas: [shouting] You idiot! What the hell! This shoe cost me 10K!\n•"
+    },
+    "Pilot": {
+      "actor": "A.S. Duggal",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Aunt at Farhan's Birth": {
+      "actor": "Dilshad Edibam",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "ICE Student 2": {
+      "actor": "Aakkash Dabhade",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Campus Interview Panelist 1": {
+      "actor": "Keshav Rae",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Raju Rastogi": {
+      "actor": "Sharman Joshi",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [
+        "Viru Sahastrabudhhe: In that case Mr. Raju Rastogi?\nRaju Rastogi: [drunk] Yes, sir!\nViru Sahastrabudhhe: Can you tell us how an induction motor start?\nRaju Rastogi: [claps and then shouts] Vrrrrommmmmm. Vrrrrrrrooom.\n•",
+        "Pia V. Sahastrabudhhe: [Now that everyone knows, Rancho's real surname is not Chhanchhad] Thank God, after marriage my name wont be Pia Chhanchhad!\nRaju Rastogi: So what is your actual name?\nRancho: Phunsukh Wangdu.\nFarhan Qureshi: What?\nPia V. Sahastrabudhhe: [Thinking of her future name] Pia Wangdu?\nRancho: [to Raju & Farhan] Phunsukh Wangdu.\nFarhan Qureshi: Phunsukh Wangdu? Silencer's Phunsukh Wangdu?\nPia V. Sahastrabudhhe: I don't want to be named Pia Wangdu!\nRancho: [to Raju & Farhan] Yes.\nPia V. Sahastrabudhhe: Can I keep my name after marriage?\n•",
+        "Raju Rastogi: Sir, I have learnt to stand up on my feet after having broken both my legs. This attitude has come with great difficulty. No sir, I can't. You may keep your job, and let me keep my attitude.\n•",
+        "Raju Rastogi: [Eating biscuits bought by Omi Vaidya and confused over Javed Jaffery revealed to be Rancho] Yaar Farhan, I still don't get this. I travelled all the way from Delhi to Shimla without my pants on, only to find that my classmate isn't the one who I studied with.\nFarhan Qureshi: [Echoing Joshi's statements] Even I don't get this. The same degree, the same name, the same details. But he isn't Rancho ? We better ask Chatur how he found Rancho was in Shimla.\n[Calls out to Omi Vaidya]\nFarhan Qureshi: Hey Chatur, come over here.\nChatur Ramalingam aka 'Silencer': [Runs upon being called after urinating on the street side to stop Joshi from eating his biscuits] Hey, don't dare touch these. They're authentic biscuits I bought from San Francisco. Just for Mr. Phunsukh Wangdu.\nRaju Rastogi: [Confused on hearing the name] What, Bangdu ?\nChatur Ramalingam aka 'Silencer': [Correcting Joshi] Not Bangdu. W. Wangdu. He's a scientific genius, with over a hundred patents to his name. Once my company signs a deal with him, I'll be huge.\nFarhan Qureshi: [Frustrated by Vaidya's usual tantrums] Will you stop singing the trumpet of this Wangdu and mind telling us how you found Rancho was in Shimla ?\nChatur Ramalingam aka 'Silencer': [Revealing the part of his project] You should thank Mr. Wangdu for it.\n[Shows a pic of his secretary with Aamir Khan shopping in the background]\nChatur Ramalingam aka 'Silencer': A few months back I sent my assistant Tracy to track Mr. Wangdu here and set a meeting. She couldn't find him, but call it accident I found Rancho.\nRaju Rastogi: [Further confused] So what went wrong all of a sudden ? He underwent a plastic surgery upon receiving the news that YOU of all people is coming here ?\nFarhan Qureshi: [Knowing only Javed Jaffery can reveal the truth] Raju, only one man can tell us.\n[the trio head for Arun Bali's mansion]\n•"
+      ],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": "IMDb Quotes: Viru Sahastrabudhhe: In that case Mr. Raju Rastogi?\nRaju Rastogi: [drunk] Yes, sir!\nViru Sahastrabudhhe: Can you tell us how an induction motor start?\nRaju Rastogi: [claps and then shouts] Vrrrrommmmmm. Vrrrrrrrooom.\n• Pia V. Sahastrabudhhe: [Now that everyone knows, Rancho's real surname is not Chhanchhad] Thank God, after marriage my name wont be Pia Chhanchhad!\nRaju Rastogi: So what is your actual name?\nRancho: Phunsukh Wangdu.\nFarhan Qureshi: What?\nPia V. Sahastrabudhhe: [Thinking of her future name] Pia Wangdu?\nRancho: [to Raju & Farhan] Phunsukh Wangdu.\nFarhan Qureshi: Phunsukh Wangdu? Silencer's Phunsukh Wangdu?\nPia V. Sahastrabudhhe: I don't want to be named Pia Wangdu!\nRancho: [to Raju & Farhan] Yes.\nPia V. Sahastrabudhhe: Can I keep my name after marriage?\n• Raju Rastogi: Sir, I have learnt to stand up on my feet after having broken both my legs. This attitude has come with great difficulty. No sir, I can't. You may keep your job, and let me keep my attitude.\n• Raju Rastogi: [Eating biscuits bought by Omi Vaidya and confused over Javed Jaffery revealed to be Rancho] Yaar Farhan, I still don't get this. I travelled all the way from Delhi to Shimla without my pants on, only to find that my classmate isn't the one who I studied with.\nFarhan Qureshi: [Echoing Joshi's statements] Even I don't get this. The same degree, the same name, the same details. But he isn't Rancho ? We better ask Chatur how he found Rancho was in Shimla.\n[Calls out to Omi Vaidya]\nFarhan Qureshi: Hey Chatur, come over here.\nChatur Ramalingam aka 'Silencer': [Runs upon being called after urinating on the street side to stop Joshi from eating his biscuits] Hey, don't dare touch these. They're authentic biscuits I bought from San Francisco. Just for Mr. Phunsukh Wangdu.\nRaju Rastogi: [Confused on hearing the name] What, Bangdu ?\nChatur Ramalingam aka 'Silencer': [Correcting Joshi] Not Bangdu. W. Wangdu. He's a scientific genius, with over a hundred patents to his name. Once my company signs a deal with him, I'll be huge.\nFarhan Qureshi: [Frustrated by Vaidya's usual tantrums] Will you stop singing the trumpet of this Wangdu and mind telling us how you found Rancho was in Shimla ?\nChatur Ramalingam aka 'Silencer': [Revealing the part of his project] You should thank Mr. Wangdu for it.\n[Shows a pic of his secretary with Aamir Khan shopping in the background]\nChatur Ramalingam aka 'Silencer': A few months back I sent my assistant Tracy to track Mr. Wangdu here and set a meeting. She couldn't find him, but call it accident I found Rancho.\nRaju Rastogi: [Further confused] So what went wrong all of a sudden ? He underwent a plastic surgery upon receiving the news that YOU of all people is coming here ?\nFarhan Qureshi: [Knowing only Javed Jaffery can reveal the truth] Raju, only one man can tell us.\n[the trio head for Arun Bali's mansion]\n•"
+    },
+    "Student": {
+      "actor": "Komal Jha",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Library Clerk": {
+      "actor": "Sonu",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Samej Naramuk": {
+      "actor": "James Kumaran",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Ranchoddas Chanchad": {
+      "actor": "Jaaved Jaaferi",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Junior 1": {
+      "actor": "Pitobash",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Joy Lobo": {
+      "actor": "Ali Fazal",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Campus Interview Panelist 2": {
+      "actor": "Lata Kurdikar",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Maid at Pia's House": {
+      "actor": "Nishi Singh",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Minister in Auditorium": {
+      "actor": "Atul Tiwari",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [
+        "Chatur Ramalingam aka 'Silencer': [In the auditorium, delivering a speech] Today, if ICE is touching sky-high limits, then the credit goes to only one man: Shri Viru Sahastrabudhhe! Give him a hand!\nLibrarian Dubey: [Leans towards Sahastrabudhhe] Sir, the voice is his, but the words are mine.\nChatur Ramalingam aka 'Silencer': He's a great guy, really, you are. For the past 32 years in this college, he has continuously committed rapes upon rapes.\nRancho: [to Rastogi] He meant, \"Miracles upon miracles.\"\nChatur Ramalingam aka 'Silencer': I hope he continues to do so. We often wondered how a person in his lifetime can do these many rapes. With this extreme self-discipline, he's made himself this capable. Correct usage of time, complete utilization of the bell. Somebody learn from him. Learn from him. Learn from him!\nMinister in Auditorium: [Holding back Sahastrabudhhe] Sit down, sit down!\nChatur Ramalingam aka 'Silencer': Today, we all students are here. Tomorrow, we'll spread across so many countries. I promise you all, whichever country we are in, there we'll rape! We'll bring glory to the name of ICE! We'll show everyone the ability to rape that students over here have. No other student across the globe has it! No other student! No other student!\n[after waiting for the chanting to die down]\nChatur Ramalingam aka 'Silencer': Respected minister, namaskar. You have given the thing this institution needs the most:...\nRancho: Money! Money!\nChatur Ramalingam aka 'Silencer': Breasts!\nLibrarian Dubey: Not that! That word means this!\n[Gestures breasts with his hands]\nMinister in Auditorium: What kind of insulting things is this boy saying?\nChatur Ramalingam aka 'Silencer': Everyone has breasts.\n[Shoves hand into pocket]\nChatur Ramalingam aka 'Silencer': Everyone keeps it hidden. Nobody ever gives it willingly!\nMinister in Auditorium: This guy is too vulgar!\nChatur Ramalingam aka 'Silencer': You have given your breasts to the hands of this rapist. Now, let us see how he makes use of it.\nMinister in Auditorium: Sahstrabudhhe, don't you have any brains? Indecent guy.\n[walks out of the auditorium]\nChatur Ramalingam aka 'Silencer': Let me recite a shlok for this golden occasion.\nRancho: Listen. Listen. He'll explain his farts in Sanskrit.\nChatur Ramalingam aka 'Silencer': The loudest fart sounds like a motor vehicle.\nMillimeter - MM: Fart? Go, silencer!\nChatur Ramalingam aka 'Silencer': A weaker one sounds like a train. The weakest fart is a silent killer.\n•"
+      ],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": "IMDb Quotes: Chatur Ramalingam aka 'Silencer': [In the auditorium, delivering a speech] Today, if ICE is touching sky-high limits, then the credit goes to only one man: Shri Viru Sahastrabudhhe! Give him a hand!\nLibrarian Dubey: [Leans towards Sahastrabudhhe] Sir, the voice is his, but the words are mine.\nChatur Ramalingam aka 'Silencer': He's a great guy, really, you are. For the past 32 years in this college, he has continuously committed rapes upon rapes.\nRancho: [to Rastogi] He meant, \"Miracles upon miracles.\"\nChatur Ramalingam aka 'Silencer': I hope he continues to do so. We often wondered how a person in his lifetime can do these many rapes. With this extreme self-discipline, he's made himself this capable. Correct usage of time, complete utilization of the bell. Somebody learn from him. Learn from him. Learn from him!\nMinister in Auditorium: [Holding back Sahastrabudhhe] Sit down, sit down!\nChatur Ramalingam aka 'Silencer': Today, we all students are here. Tomorrow, we'll spread across so many countries. I promise you all, whichever country we are in, there we'll rape! We'll bring glory to the name of ICE! We'll show everyone the ability to rape that students over here have. No other student across the globe has it! No other student! No other student!\n[after waiting for the chanting to die down]\nChatur Ramalingam aka 'Silencer': Respected minister, namaskar. You have given the thing this institution needs the most:...\nRancho: Money! Money!\nChatur Ramalingam aka 'Silencer': Breasts!\nLibrarian Dubey: Not that! That word means this!\n[Gestures breasts with his hands]\nMinister in Auditorium: What kind of insulting things is this boy saying?\nChatur Ramalingam aka 'Silencer': Everyone has breasts.\n[Shoves hand into pocket]\nChatur Ramalingam aka 'Silencer': Everyone keeps it hidden. Nobody ever gives it willingly!\nMinister in Auditorium: This guy is too vulgar!\nChatur Ramalingam aka 'Silencer': You have given your breasts to the hands of this rapist. Now, let us see how he makes use of it.\nMinister in Auditorium: Sahstrabudhhe, don't you have any brains? Indecent guy.\n[walks out of the auditorium]\nChatur Ramalingam aka 'Silencer': Let me recite a shlok for this golden occasion.\nRancho: Listen. Listen. He'll explain his farts in Sanskrit.\nChatur Ramalingam aka 'Silencer': The loudest fart sounds like a motor vehicle.\nMillimeter - MM: Fart? Go, silencer!\nChatur Ramalingam aka 'Silencer': A weaker one sounds like a train. The weakest fart is a silent killer.\n•"
+    },
+    "Chhote": {
+      "actor": "Shoaib Ahmed",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Professor Vaidyanathan": {
+      "actor": "Vaidyanathan",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Ranchhoddas Shamaldas Chanchad (Rancho)": {
+      "actor": "Aamir Khan",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [
+        "Machine Class Professor: Why are you back?\nRancho: Sir, I forgot to take something...\nMachine Class Professor: What?\nRancho: Instruments that record, analyse, summarise, organise, debate and explain information; that are illustrated, non-illustrated, hardbound, paperback, jacketed, non-jacketed; with foreword, introduction, table of contents, index; that are indented for the enlightenment, understanding, enrichment, enhancement and education of the human brain through sensory route of vision - sometimes touch.\nMachine Class Professor: [confused] What are you trying to say?\nRancho: Books sir! I forgot to take my books.\n•",
+        "Rancho: We'll study with our heart, but not just for grades. To quote a Wise One, Study to accomplished, not affluent. Follow excellence, and success will chase you, pants down!\n•",
+        "Rancho: [At Pia's sister's wedding] Hi.\nPia V. Sahastrabudhhe: [a little surprised, as she doesn't know him] Hello.\nRancho: I have a free advice, would you try?\nPia V. Sahastrabudhhe: [Still smiling] What?\nRancho: [Takes her drink away] Let me hold this first, else you may later throw it on me. Leave this guy.\n[Points at his fiancee]\nPia V. Sahastrabudhhe: [Now angry] What?\nSuhas: [Meanwhile her Fiancee, speaking to somebody else a little far away] Look at this coat. Yes, its quite costly, 50K.\nRancho: Look at him. He is a moving price tag! He will always keep you reminding of price of every single object he bought. Your life will become a supermarket!\nPia V. Sahastrabudhhe: [Extremely angry] Excuse me. Who the hell are you? You don't know anything about him.\nRancho: Oh, you need a demonstration! Okay, watch me, he will tell his shoe's price in a second, without anybody even asking him!\n[He pushed a waiter, who was carrying a green gooey chutney. The chutney fell on Suhas's shoe]\nSuhas: [shouting] You idiot! What the hell! This shoe cost me 10K!\n•",
+        "Rancho: Aal izz well!\n•",
+        "Rancho: [after indirectly making Pia break up with her fiancee] Come on, help us. My friend's father is very ill!\nPia V. Sahastrabudhhe: Go away!\nRancho: Come on! You are almost a doctor! What is that oath you take... oh yes, Hippocratic oath - I will help a fellow patient, I remain a member of society with special obligations etc.\nPia V. Sahastrabudhhe: [Reluctantly allows him to get up on her scooter] Okay.\nPia V. Sahastrabudhhe: [Later when Rancho is speeding with the scooter, with the patient and Pia on the back, towards the hospital] You crashed my sister's wedding, you broke my engagement, for you my Dad keeps taking blood pressure tablets... and I am helping you? Hippocrates screwed us Doctors!\n•",
+        "Pia V. Sahastrabudhhe: [Now that everyone knows, Rancho's real surname is not Chhanchhad] Thank God, after marriage my name wont be Pia Chhanchhad!\nRaju Rastogi: So what is your actual name?\nRancho: Phunsukh Wangdu.\nFarhan Qureshi: What?\nPia V. Sahastrabudhhe: [Thinking of her future name] Pia Wangdu?\nRancho: [to Raju & Farhan] Phunsukh Wangdu.\nFarhan Qureshi: Phunsukh Wangdu? Silencer's Phunsukh Wangdu?\nPia V. Sahastrabudhhe: I don't want to be named Pia Wangdu!\nRancho: [to Raju & Farhan] Yes.\nPia V. Sahastrabudhhe: Can I keep my name after marriage?\n•",
+        "Chatur Ramalingam aka 'Silencer': [In the auditorium, delivering a speech] Today, if ICE is touching sky-high limits, then the credit goes to only one man: Shri Viru Sahastrabudhhe! Give him a hand!\nLibrarian Dubey: [Leans towards Sahastrabudhhe] Sir, the voice is his, but the words are mine.\nChatur Ramalingam aka 'Silencer': He's a great guy, really, you are. For the past 32 years in this college, he has continuously committed rapes upon rapes.\nRancho: [to Rastogi] He meant, \"Miracles upon miracles.\"\nChatur Ramalingam aka 'Silencer': I hope he continues to do so. We often wondered how a person in his lifetime can do these many rapes. With this extreme self-discipline, he's made himself this capable. Correct usage of time, complete utilization of the bell. Somebody learn from him. Learn from him. Learn from him!\nMinister in Auditorium: [Holding back Sahastrabudhhe] Sit down, sit down!\nChatur Ramalingam aka 'Silencer': Today, we all students are here. Tomorrow, we'll spread across so many countries. I promise you all, whichever country we are in, there we'll rape! We'll bring glory to the name of ICE! We'll show everyone the ability to rape that students over here have. No other student across the globe has it! No other student! No other student!\n[after waiting for the chanting to die down]\nChatur Ramalingam aka 'Silencer': Respected minister, namaskar. You have given the thing this institution needs the most:...\nRancho: Money! Money!\nChatur Ramalingam aka 'Silencer': Breasts!\nLibrarian Dubey: Not that! That word means this!\n[Gestures breasts with his hands]\nMinister in Auditorium: What kind of insulting things is this boy saying?\nChatur Ramalingam aka 'Silencer': Everyone has breasts.\n[Shoves hand into pocket]\nChatur Ramalingam aka 'Silencer': Everyone keeps it hidden. Nobody ever gives it willingly!\nMinister in Auditorium: This guy is too vulgar!\nChatur Ramalingam aka 'Silencer': You have given your breasts to the hands of this rapist. Now, let us see how he makes use of it.\nMinister in Auditorium: Sahstrabudhhe, don't you have any brains? Indecent guy.\n[walks out of the auditorium]\nChatur Ramalingam aka 'Silencer': Let me recite a shlok for this golden occasion.\nRancho: Listen. Listen. He'll explain his farts in Sanskrit.\nChatur Ramalingam aka 'Silencer': The loudest fart sounds like a motor vehicle.\nMillimeter - MM: Fart? Go, silencer!\nChatur Ramalingam aka 'Silencer': A weaker one sounds like a train. The weakest fart is a silent killer.\n•",
+        "Viru Sahastrabudhhe: [Angrily silencing students laughing] Quiet!\n[Virus points at Rancho]\nViru Sahastrabudhhe: Nonsense! Is this how you'll teach engineering?\nRancho: Sir, I wasn't teaching you engineering. You're an expert at that. I was teaching you... how to teach.\nViru Sahastrabudhhe: [gets surprised]\nRancho: And I'm sure one day you'll learn, because unlike you, I never abandon my weak students.\n•",
+        "Rancho: These engineers are very smart sir, they didn't invent a machine which can measure the pressure on the brain. If they had, we would have come to know that this was not a suicide but a Murder.\n•",
+        "Rancho: I never manage to plant the kiss dude... the nose comes in between.\n•",
+        "Rancho: Do you know why I come first?\nFarhan Qureshi: Why?\nRancho: I'm in love with machine. Engineering is my passion.\n•",
+        "Rancho: The chicken doesn't know the fate of its egg. Will it be hatched or become fried egg?\n•",
+        "Rancho: Sir, why this seating according to rank?\nViru Sahastrabudhhe: Any problem with that?\nRancho: Yes, this grading system is like a caste system. A-graders: Kings, C-graders: Slaves. It's not nice, sir.\nViru Sahastrabudhhe: You have a better idea?\nRancho: Yes. Results should not be displayed at all. Why publicise someone's flaws? If your iron count is low, will the doctor prescribe tonic or air your report on TV? You see, sir?\nViru Sahastrabudhhe: So basically, what you're saying is, I should personally go to each student's room and whisper in their ears: \"You have come first\", \"You're second\", \"Oh, I'm so sorry, you have failed\".\nRancho: No sir, I mean grades create a divide. I've topped so I'm next to you. My pals came last, they're in the back corner.\nViru Sahastrabudhhe: At least they're in the corner. More time with you, and they'll be out of the photo. They will neither pass, nor get a job.\nRancho: They'll get jobs, sir. There must be some firm that...\n[Looking at Chatur]\nRancho: prefer humans to machines. They'll get jobs. I guarantee.\nViru Sahastrabudhhe: You guarantee it?\nRancho: Bet, sir?\nViru Sahastrabudhhe: Govind!\nGovind: Yes, sir?\nViru Sahastrabudhhe: [Pointing at Raju and Farhan] Even if one of them gets a job in campus interviews... shave off my moustache.\nGovind: [Shocked]\nRancho: [Shocked] Sir!\nViru Sahastrabudhhe: Happy?\nRancho: Happy, sir.\n•",
+        "Rancho: We have a lots of exam but have only one dad.\n•",
+        "Farhan Qureshi: [Camera shot from afar on the top of the college tank, laughing maniacally and drunk] Too good yaar Rancho. Thuchuk, Thuchuk.\n[Turns around as Omi Vaidya barges in throwing his liquor bottle]\nFarhan Qureshi: Hey, who the hell is it ?\nChatur Ramalingam aka Silencer: [In drunken rage after being publicly humiliated following the Teacher's Day speech] You swines, what have I done to you ?\nRancho: [Taking it casually] Sorry bro Chatur. Don't take it personally.\nChatur Ramalingam aka 'Silencer': [In continued anger] I'll take it personally. I'll think of it each day. I'll think of it each minute. Chatur Ramalingam won't forget this humiliation so easily.\nRancho: [Continuing to be casual] Actually Chatur, we were trying to explain Raju that he enjoy science rather than read it as a subject.\nChatur Ramalingam aka 'Silencer': [Responding scornfully] I ain't here to enjoy science, Chhanchad.\nFarhan Qureshi: [Mocking Omi Vaidya] So what're you here for, raping science ? Damn Thuchuk Thuchuk.\nChatur Ramalingam aka 'Silencer': [Swearing revenge] Yeah, go ahead, laugh at my methods. But the day I succeed, I'll have the last laugh and you'll cry uncontrollably.\nRancho: Think it over again, Chatur. You're boarding the wrong train. Become such a brilliant engineer that success would follow you, not the other way round.\nChatur Ramalingam aka 'Silencer': [In denial] These philosophies don't work in the real world Chanchad. You board your train, I'll board mine. What say, wanna bet ? Come back here after 10 years, let's see who's more successful. Got the guts ?\n[Picks up a glass shard and inscribes 5th Sept on the wall]\nChatur Ramalingam aka 'Silencer': Here we go, we'll meet again after 10 years. We'll see who's where.\n[In a threatening tone as he's leaving]\nChatur Ramalingam aka 'Silencer': Don't forget this date.\n•"
+      ],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": "IMDb Quotes: Machine Class Professor: Why are you back?\nRancho: Sir, I forgot to take something...\nMachine Class Professor: What?\nRancho: Instruments that record, analyse, summarise, organise, debate and explain information; that are illustrated, non-illustrated, hardbound, paperback, jacketed, non-jacketed; with foreword, introduction, table of contents, index; that are indented for the enlightenment, understanding, enrichment, enhancement and education of the human brain through sensory route of vision - sometimes touch.\nMachine Class Professor: [confused] What are you trying to say?\nRancho: Books sir! I forgot to take my books.\n• Rancho: We'll study with our heart, but not just for grades. To quote a Wise One, Study to accomplished, not affluent. Follow excellence, and success will chase you, pants down!\n• Rancho: [At Pia's sister's wedding] Hi.\nPia V. Sahastrabudhhe: [a little surprised, as she doesn't know him] Hello.\nRancho: I have a free advice, would you try?\nPia V. Sahastrabudhhe: [Still smiling] What?\nRancho: [Takes her drink away] Let me hold this first, else you may later throw it on me. Leave this guy.\n[Points at his fiancee]\nPia V. Sahastrabudhhe: [Now angry] What?\nSuhas: [Meanwhile her Fiancee, speaking to somebody else a little far away] Look at this coat. Yes, its quite costly, 50K.\nRancho: Look at him. He is a moving price tag! He will always keep you reminding of price of every single object he bought. Your life will become a supermarket!\nPia V. Sahastrabudhhe: [Extremely angry] Excuse me. Who the hell are you? You don't know anything about him.\nRancho: Oh, you need a demonstration! Okay, watch me, he will tell his shoe's price in a second, without anybody even asking him!\n[He pushed a waiter, who was carrying a green gooey chutney. The chutney fell on Suhas's shoe]\nSuhas: [shouting] You idiot! What the hell! This shoe cost me 10K!\n• Rancho: Aal izz well!\n• Rancho: [after indirectly making Pia break up with her fiancee] Come on, help us. My friend's father is very ill!\nPia V. Sahastrabudhhe: Go away!\nRancho: Come on! You are almost a doctor! What is that oath you take... oh yes, Hippocratic oath - I will help a fellow patient, I remain a member of society with special obligations etc.\nPia V. Sahastrabudhhe: [Reluctantly allows him to get up on her scooter] Okay.\nPia V. Sahastrabudhhe: [Later when Rancho is speeding with the scooter, with the patient and Pia on the back, towards the hospital] You crashed my sister's wedding, you broke my engagement, for you my Dad keeps taking blood pressure tablets... and I am helping you? Hippocrates screwed us Doctors!\n• Pia V. Sahastrabudhhe: [Now that everyone knows, Rancho's real surname is not Chhanchhad] Thank God, after marriage my name wont be Pia Chhanchhad!\nRaju Rastogi: So what is your actual name?\nRancho: Phunsukh Wangdu.\nFarhan Qureshi: What?\nPia V. Sahastrabudhhe: [Thinking of her future name] Pia Wangdu?\nRancho: [to Raju & Farhan] Phunsukh Wangdu.\nFarhan Qureshi: Phunsukh Wangdu? Silencer's Phunsukh Wangdu?\nPia V. Sahastrabudhhe: I don't want to be named Pia Wangdu!\nRancho: [to Raju & Farhan] Yes.\nPia V. Sahastrabudhhe: Can I keep my name after marriage?\n• Chatur Ramalingam aka 'Silencer': [In the auditorium, delivering a speech] Today, if ICE is touching sky-high limits, then the credit goes to only one man: Shri Viru Sahastrabudhhe! Give him a hand!\nLibrarian Dubey: [Leans towards Sahastrabudhhe] Sir, the voice is his, but the words are mine.\nChatur Ramalingam aka 'Silencer': He's a great guy, really, you are. For the past 32 years in this college, he has continuously committed rapes upon rapes.\nRancho: [to Rastogi] He meant, \"Miracles upon miracles.\"\nChatur Ramalingam aka 'Silencer': I hope he continues to do so. We often wondered how a person in his lifetime can do these many rapes. With this extreme self-discipline, he's made himself this capable. Correct usage of time, complete utilization of the bell. Somebody learn from him. Learn from him. Learn from him!\nMinister in Auditorium: [Holding back Sahastrabudhhe] Sit down, sit down!\nChatur Ramalingam aka 'Silencer': Today, we all students are here. Tomorrow, we'll spread across so many countries. I promise you all, whichever country we are in, there we'll rape! We'll bring glory to the name of ICE! We'll show everyone the ability to rape that students over here have. No other student across the globe has it! No other student! No other student!\n[after waiting for the chanting to die down]\nChatur Ramalingam aka 'Silencer': Respected minister, namaskar. You have given the thing this institution needs the most:...\nRancho: Money! Money!\nChatur Ramalingam aka 'Silencer': Breasts!\nLibrarian Dubey: Not that! That word means this!\n[Gestures breasts with his hands]\nMinister in Auditorium: What kind of insulting things is this boy saying?\nChatur Ramalingam aka 'Silencer': Everyone has breasts.\n[Shoves hand into pocket]\nChatur Ramalingam aka 'Silencer': Everyone keeps it hidden. Nobody ever gives it willingly!\nMinister in Auditorium: This guy is too vulgar!\nChatur Ramalingam aka 'Silencer': You have given your breasts to the hands of this rapist. Now, let us see how he makes use of it.\nMinister in Auditorium: Sahstrabudhhe, don't you have any brains? Indecent guy.\n[walks out of the auditorium]\nChatur Ramalingam aka 'Silencer': Let me recite a shlok for this golden occasion.\nRancho: Listen. Listen. He'll explain his farts in Sanskrit.\nChatur Ramalingam aka 'Silencer': The loudest fart sounds like a motor vehicle.\nMillimeter - MM: Fart? Go, silencer!\nChatur Ramalingam aka 'Silencer': A weaker one sounds like a train. The weakest fart is a silent killer.\n• Viru Sahastrabudhhe: [Angrily silencing students laughing] Quiet!\n[Virus points at Rancho]\nViru Sahastrabudhhe: Nonsense! Is this how you'll teach engineering?\nRancho: Sir, I wasn't teaching you engineering. You're an expert at that. I was teaching you... how to teach.\nViru Sahastrabudhhe: [gets surprised]\nRancho: And I'm sure one day you'll learn, because unlike you, I never abandon my weak students.\n• Rancho: These engineers are very smart sir, they didn't invent a machine which can measure the pressure on the brain. If they had, we would have come to know that this was not a suicide but a Murder.\n• Rancho: I never manage to plant the kiss dude... the nose comes in between.\n• Rancho: Do you know why I come first?\nFarhan Qureshi: Why?\nRancho: I'm in love with machine. Engineering is my passion.\n• Rancho: The chicken doesn't know the fate of its egg. Will it be hatched or become fried egg?\n• Rancho: Sir, why this seating according to rank?\nViru Sahastrabudhhe: Any problem with that?\nRancho: Yes, this grading system is like a caste system. A-graders: Kings, C-graders: Slaves. It's not nice, sir.\nViru Sahastrabudhhe: You have a better idea?\nRancho: Yes. Results should not be displayed at all. Why publicise someone's flaws? If your iron count is low, will the doctor prescribe tonic or air your report on TV? You see, sir?\nViru Sahastrabudhhe: So basically, what you're saying is, I should personally go to each student's room and whisper in their ears: \"You have come first\", \"You're second\", \"Oh, I'm so sorry, you have failed\".\nRancho: No sir, I mean grades create a divide. I've topped so I'm next to you. My pals came last, they're in the back corner.\nViru Sahastrabudhhe: At least they're in the corner. More time with you, and they'll be out of the photo. They will neither pass, nor get a job.\nRancho: They'll get jobs, sir. There must be some firm that...\n[Looking at Chatur]\nRancho: prefer humans to machines. They'll get jobs. I guarantee.\nViru Sahastrabudhhe: You guarantee it?\nRancho: Bet, sir?\nViru Sahastrabudhhe: Govind!\nGovind: Yes, sir?\nViru Sahastrabudhhe: [Pointing at Raju and Farhan] Even if one of them gets a job in campus interviews... shave off my moustache.\nGovind: [Shocked]\nRancho: [Shocked] Sir!\nViru Sahastrabudhhe: Happy?\nRancho: Happy, sir.\n• Rancho: We have a lots of exam but have only one dad.\n• Farhan Qureshi: [Camera shot from afar on the top of the college tank, laughing maniacally and drunk] Too good yaar Rancho. Thuchuk, Thuchuk.\n[Turns around as Omi Vaidya barges in throwing his liquor bottle]\nFarhan Qureshi: Hey, who the hell is it ?\nChatur Ramalingam aka Silencer: [In drunken rage after being publicly humiliated following the Teacher's Day speech] You swines, what have I done to you ?\nRancho: [Taking it casually] Sorry bro Chatur. Don't take it personally.\nChatur Ramalingam aka 'Silencer': [In continued anger] I'll take it personally. I'll think of it each day. I'll think of it each minute. Chatur Ramalingam won't forget this humiliation so easily.\nRancho: [Continuing to be casual] Actually Chatur, we were trying to explain Raju that he enjoy science rather than read it as a subject.\nChatur Ramalingam aka 'Silencer': [Responding scornfully] I ain't here to enjoy science, Chhanchad.\nFarhan Qureshi: [Mocking Omi Vaidya] So what're you here for, raping science ? Damn Thuchuk Thuchuk.\nChatur Ramalingam aka 'Silencer': [Swearing revenge] Yeah, go ahead, laugh at my methods. But the day I succeed, I'll have the last laugh and you'll cry uncontrollably.\nRancho: Think it over again, Chatur. You're boarding the wrong train. Become such a brilliant engineer that success would follow you, not the other way round.\nChatur Ramalingam aka 'Silencer': [In denial] These philosophies don't work in the real world Chanchad. You board your train, I'll board mine. What say, wanna bet ? Come back here after 10 years, let's see who's more successful. Got the guts ?\n[Picks up a glass shard and inscribes 5th Sept on the wall]\nChatur Ramalingam aka 'Silencer': Here we go, we'll meet again after 10 years. We'll see who's where.\n[In a threatening tone as he's leaving]\nChatur Ramalingam aka 'Silencer': Don't forget this date.\n•"
+    },
+    "College Security Guard": {
+      "actor": "Sarvanna",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Farhan Qureshi": {
+      "actor": "Madhavan",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [
+        "Farhan Qureshi: [narrating] Today my respect for that idiot shot up. Most of us went to college just for a degree. No degree meant no plum job, no pretty wife, no credit card, no social status. But none of this mattered to him, he was in college for the joy of learning, he never cared if he was first or last.\n•",
+        "Farhan Qureshi: [Narrating] We learnt a lesson in Human Behavior: Your friend fails, you feel bad. Your friend tops, you feel worse.\n•",
+        "Pia V. Sahastrabudhhe: [Now that everyone knows, Rancho's real surname is not Chhanchhad] Thank God, after marriage my name wont be Pia Chhanchhad!\nRaju Rastogi: So what is your actual name?\nRancho: Phunsukh Wangdu.\nFarhan Qureshi: What?\nPia V. Sahastrabudhhe: [Thinking of her future name] Pia Wangdu?\nRancho: [to Raju & Farhan] Phunsukh Wangdu.\nFarhan Qureshi: Phunsukh Wangdu? Silencer's Phunsukh Wangdu?\nPia V. Sahastrabudhhe: I don't want to be named Pia Wangdu!\nRancho: [to Raju & Farhan] Yes.\nPia V. Sahastrabudhhe: Can I keep my name after marriage?\n•",
+        "Farhan Qureshi: [narrating] I've always been a law abiding citizen. But in the last 24 hours, I grounded an airplane, nearly flushed someone's remains down the toilet, and helped Pia escape her wedding. All for Rancho. He would've done the same for any of us, too, like stealing a copy of the final exam that was designed for Raju's failure.\n•",
+        "Farhan Qureshi: [narrating] Rancho was right when he said \"Pursue excellence, and success will follow, pants down!\"\n•",
+        "Farhan Qureshi: If I become a photographer? I'll just earn less, right? My home will be small, my car will be small. But, Dad, I'll be happy! I'll be really happy. Whatever I do, I will be doing it from my heart.\n•",
+        "Rancho: Do you know why I come first?\nFarhan Qureshi: Why?\nRancho: I'm in love with machine. Engineering is my passion.\n•",
+        "Farhan Qureshi: [Camera shot from afar on the top of the college tank, laughing maniacally and drunk] Too good yaar Rancho. Thuchuk, Thuchuk.\n[Turns around as Omi Vaidya barges in throwing his liquor bottle]\nFarhan Qureshi: Hey, who the hell is it ?\nChatur Ramalingam aka Silencer: [In drunken rage after being publicly humiliated following the Teacher's Day speech] You swines, what have I done to you ?\nRancho: [Taking it casually] Sorry bro Chatur. Don't take it personally.\nChatur Ramalingam aka 'Silencer': [In continued anger] I'll take it personally. I'll think of it each day. I'll think of it each minute. Chatur Ramalingam won't forget this humiliation so easily.\nRancho: [Continuing to be casual] Actually Chatur, we were trying to explain Raju that he enjoy science rather than read it as a subject.\nChatur Ramalingam aka 'Silencer': [Responding scornfully] I ain't here to enjoy science, Chhanchad.\nFarhan Qureshi: [Mocking Omi Vaidya] So what're you here for, raping science ? Damn Thuchuk Thuchuk.\nChatur Ramalingam aka 'Silencer': [Swearing revenge] Yeah, go ahead, laugh at my methods. But the day I succeed, I'll have the last laugh and you'll cry uncontrollably.\nRancho: Think it over again, Chatur. You're boarding the wrong train. Become such a brilliant engineer that success would follow you, not the other way round.\nChatur Ramalingam aka 'Silencer': [In denial] These philosophies don't work in the real world Chanchad. You board your train, I'll board mine. What say, wanna bet ? Come back here after 10 years, let's see who's more successful. Got the guts ?\n[Picks up a glass shard and inscribes 5th Sept on the wall]\nChatur Ramalingam aka 'Silencer': Here we go, we'll meet again after 10 years. We'll see who's where.\n[In a threatening tone as he's leaving]\nChatur Ramalingam aka 'Silencer': Don't forget this date.\n•",
+        "Raju Rastogi: [Eating biscuits bought by Omi Vaidya and confused over Javed Jaffery revealed to be Rancho] Yaar Farhan, I still don't get this. I travelled all the way from Delhi to Shimla without my pants on, only to find that my classmate isn't the one who I studied with.\nFarhan Qureshi: [Echoing Joshi's statements] Even I don't get this. The same degree, the same name, the same details. But he isn't Rancho ? We better ask Chatur how he found Rancho was in Shimla.\n[Calls out to Omi Vaidya]\nFarhan Qureshi: Hey Chatur, come over here.\nChatur Ramalingam aka 'Silencer': [Runs upon being called after urinating on the street side to stop Joshi from eating his biscuits] Hey, don't dare touch these. They're authentic biscuits I bought from San Francisco. Just for Mr. Phunsukh Wangdu.\nRaju Rastogi: [Confused on hearing the name] What, Bangdu ?\nChatur Ramalingam aka 'Silencer': [Correcting Joshi] Not Bangdu. W. Wangdu. He's a scientific genius, with over a hundred patents to his name. Once my company signs a deal with him, I'll be huge.\nFarhan Qureshi: [Frustrated by Vaidya's usual tantrums] Will you stop singing the trumpet of this Wangdu and mind telling us how you found Rancho was in Shimla ?\nChatur Ramalingam aka 'Silencer': [Revealing the part of his project] You should thank Mr. Wangdu for it.\n[Shows a pic of his secretary with Aamir Khan shopping in the background]\nChatur Ramalingam aka 'Silencer': A few months back I sent my assistant Tracy to track Mr. Wangdu here and set a meeting. She couldn't find him, but call it accident I found Rancho.\nRaju Rastogi: [Further confused] So what went wrong all of a sudden ? He underwent a plastic surgery upon receiving the news that YOU of all people is coming here ?\nFarhan Qureshi: [Knowing only Javed Jaffery can reveal the truth] Raju, only one man can tell us.\n[the trio head for Arun Bali's mansion]\n•"
+      ],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": "IMDb Quotes: Farhan Qureshi: [narrating] Today my respect for that idiot shot up. Most of us went to college just for a degree. No degree meant no plum job, no pretty wife, no credit card, no social status. But none of this mattered to him, he was in college for the joy of learning, he never cared if he was first or last.\n• Farhan Qureshi: [Narrating] We learnt a lesson in Human Behavior: Your friend fails, you feel bad. Your friend tops, you feel worse.\n• Pia V. Sahastrabudhhe: [Now that everyone knows, Rancho's real surname is not Chhanchhad] Thank God, after marriage my name wont be Pia Chhanchhad!\nRaju Rastogi: So what is your actual name?\nRancho: Phunsukh Wangdu.\nFarhan Qureshi: What?\nPia V. Sahastrabudhhe: [Thinking of her future name] Pia Wangdu?\nRancho: [to Raju & Farhan] Phunsukh Wangdu.\nFarhan Qureshi: Phunsukh Wangdu? Silencer's Phunsukh Wangdu?\nPia V. Sahastrabudhhe: I don't want to be named Pia Wangdu!\nRancho: [to Raju & Farhan] Yes.\nPia V. Sahastrabudhhe: Can I keep my name after marriage?\n• Farhan Qureshi: [narrating] I've always been a law abiding citizen. But in the last 24 hours, I grounded an airplane, nearly flushed someone's remains down the toilet, and helped Pia escape her wedding. All for Rancho. He would've done the same for any of us, too, like stealing a copy of the final exam that was designed for Raju's failure.\n• Farhan Qureshi: [narrating] Rancho was right when he said \"Pursue excellence, and success will follow, pants down!\"\n• Farhan Qureshi: If I become a photographer? I'll just earn less, right? My home will be small, my car will be small. But, Dad, I'll be happy! I'll be really happy. Whatever I do, I will be doing it from my heart.\n• Rancho: Do you know why I come first?\nFarhan Qureshi: Why?\nRancho: I'm in love with machine. Engineering is my passion.\n• Farhan Qureshi: [Camera shot from afar on the top of the college tank, laughing maniacally and drunk] Too good yaar Rancho. Thuchuk, Thuchuk.\n[Turns around as Omi Vaidya barges in throwing his liquor bottle]\nFarhan Qureshi: Hey, who the hell is it ?\nChatur Ramalingam aka Silencer: [In drunken rage after being publicly humiliated following the Teacher's Day speech] You swines, what have I done to you ?\nRancho: [Taking it casually] Sorry bro Chatur. Don't take it personally.\nChatur Ramalingam aka 'Silencer': [In continued anger] I'll take it personally. I'll think of it each day. I'll think of it each minute. Chatur Ramalingam won't forget this humiliation so easily.\nRancho: [Continuing to be casual] Actually Chatur, we were trying to explain Raju that he enjoy science rather than read it as a subject.\nChatur Ramalingam aka 'Silencer': [Responding scornfully] I ain't here to enjoy science, Chhanchad.\nFarhan Qureshi: [Mocking Omi Vaidya] So what're you here for, raping science ? Damn Thuchuk Thuchuk.\nChatur Ramalingam aka 'Silencer': [Swearing revenge] Yeah, go ahead, laugh at my methods. But the day I succeed, I'll have the last laugh and you'll cry uncontrollably.\nRancho: Think it over again, Chatur. You're boarding the wrong train. Become such a brilliant engineer that success would follow you, not the other way round.\nChatur Ramalingam aka 'Silencer': [In denial] These philosophies don't work in the real world Chanchad. You board your train, I'll board mine. What say, wanna bet ? Come back here after 10 years, let's see who's more successful. Got the guts ?\n[Picks up a glass shard and inscribes 5th Sept on the wall]\nChatur Ramalingam aka 'Silencer': Here we go, we'll meet again after 10 years. We'll see who's where.\n[In a threatening tone as he's leaving]\nChatur Ramalingam aka 'Silencer': Don't forget this date.\n• Raju Rastogi: [Eating biscuits bought by Omi Vaidya and confused over Javed Jaffery revealed to be Rancho] Yaar Farhan, I still don't get this. I travelled all the way from Delhi to Shimla without my pants on, only to find that my classmate isn't the one who I studied with.\nFarhan Qureshi: [Echoing Joshi's statements] Even I don't get this. The same degree, the same name, the same details. But he isn't Rancho ? We better ask Chatur how he found Rancho was in Shimla.\n[Calls out to Omi Vaidya]\nFarhan Qureshi: Hey Chatur, come over here.\nChatur Ramalingam aka 'Silencer': [Runs upon being called after urinating on the street side to stop Joshi from eating his biscuits] Hey, don't dare touch these. They're authentic biscuits I bought from San Francisco. Just for Mr. Phunsukh Wangdu.\nRaju Rastogi: [Confused on hearing the name] What, Bangdu ?\nChatur Ramalingam aka 'Silencer': [Correcting Joshi] Not Bangdu. W. Wangdu. He's a scientific genius, with over a hundred patents to his name. Once my company signs a deal with him, I'll be huge.\nFarhan Qureshi: [Frustrated by Vaidya's usual tantrums] Will you stop singing the trumpet of this Wangdu and mind telling us how you found Rancho was in Shimla ?\nChatur Ramalingam aka 'Silencer': [Revealing the part of his project] You should thank Mr. Wangdu for it.\n[Shows a pic of his secretary with Aamir Khan shopping in the background]\nChatur Ramalingam aka 'Silencer': A few months back I sent my assistant Tracy to track Mr. Wangdu here and set a meeting. She couldn't find him, but call it accident I found Rancho.\nRaju Rastogi: [Further confused] So what went wrong all of a sudden ? He underwent a plastic surgery upon receiving the news that YOU of all people is coming here ?\nFarhan Qureshi: [Knowing only Javed Jaffery can reveal the truth] Raju, only one man can tell us.\n[the trio head for Arun Bali's mansion]\n•"
+    },
+    "Raju's Mother": {
+      "actor": "Amardeep Jha",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Chatur Ramalingam": {
+      "actor": "Omi Vaidya",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [
+        "Chatur Ramalingam aka 'Silencer': [In the auditorium, delivering a speech] Today, if ICE is touching sky-high limits, then the credit goes to only one man: Shri Viru Sahastrabudhhe! Give him a hand!\nLibrarian Dubey: [Leans towards Sahastrabudhhe] Sir, the voice is his, but the words are mine.\nChatur Ramalingam aka 'Silencer': He's a great guy, really, you are. For the past 32 years in this college, he has continuously committed rapes upon rapes.\nRancho: [to Rastogi] He meant, \"Miracles upon miracles.\"\nChatur Ramalingam aka 'Silencer': I hope he continues to do so. We often wondered how a person in his lifetime can do these many rapes. With this extreme self-discipline, he's made himself this capable. Correct usage of time, complete utilization of the bell. Somebody learn from him. Learn from him. Learn from him!\nMinister in Auditorium: [Holding back Sahastrabudhhe] Sit down, sit down!\nChatur Ramalingam aka 'Silencer': Today, we all students are here. Tomorrow, we'll spread across so many countries. I promise you all, whichever country we are in, there we'll rape! We'll bring glory to the name of ICE! We'll show everyone the ability to rape that students over here have. No other student across the globe has it! No other student! No other student!\n[after waiting for the chanting to die down]\nChatur Ramalingam aka 'Silencer': Respected minister, namaskar. You have given the thing this institution needs the most:...\nRancho: Money! Money!\nChatur Ramalingam aka 'Silencer': Breasts!\nLibrarian Dubey: Not that! That word means this!\n[Gestures breasts with his hands]\nMinister in Auditorium: What kind of insulting things is this boy saying?\nChatur Ramalingam aka 'Silencer': Everyone has breasts.\n[Shoves hand into pocket]\nChatur Ramalingam aka 'Silencer': Everyone keeps it hidden. Nobody ever gives it willingly!\nMinister in Auditorium: This guy is too vulgar!\nChatur Ramalingam aka 'Silencer': You have given your breasts to the hands of this rapist. Now, let us see how he makes use of it.\nMinister in Auditorium: Sahstrabudhhe, don't you have any brains? Indecent guy.\n[walks out of the auditorium]\nChatur Ramalingam aka 'Silencer': Let me recite a shlok for this golden occasion.\nRancho: Listen. Listen. He'll explain his farts in Sanskrit.\nChatur Ramalingam aka 'Silencer': The loudest fart sounds like a motor vehicle.\nMillimeter - MM: Fart? Go, silencer!\nChatur Ramalingam aka 'Silencer': A weaker one sounds like a train. The weakest fart is a silent killer.\n•",
+        "Chatur Ramalingam aka 'Silencer': Sir: Machines are any combination of bodies so connected that their relative motions are constrained, and by which means force and motion may be transmitted and modified, as a screw and its nut, or a lever arranged to turn about a fulcrum or a pulley about its pivot, et cetera; especially, a construction, more or less complex, consisting of a combination of moving parts or simple mechanical elements, as wheels, levers, cams et cetera.\n•",
+        "Chatur Ramalingam aka 'Silencer': [Chatur unzips his pants and presents his butt] Your Majesty, thou art great! Accept this humble offering!\n•",
+        "Chatur Ramalingam aka 'Silencer': Remember? I'd challenged that idiot right here.\n•",
+        "Farhan Qureshi: [Camera shot from afar on the top of the college tank, laughing maniacally and drunk] Too good yaar Rancho. Thuchuk, Thuchuk.\n[Turns around as Omi Vaidya barges in throwing his liquor bottle]\nFarhan Qureshi: Hey, who the hell is it ?\nChatur Ramalingam aka Silencer: [In drunken rage after being publicly humiliated following the Teacher's Day speech] You swines, what have I done to you ?\nRancho: [Taking it casually] Sorry bro Chatur. Don't take it personally.\nChatur Ramalingam aka 'Silencer': [In continued anger] I'll take it personally. I'll think of it each day. I'll think of it each minute. Chatur Ramalingam won't forget this humiliation so easily.\nRancho: [Continuing to be casual] Actually Chatur, we were trying to explain Raju that he enjoy science rather than read it as a subject.\nChatur Ramalingam aka 'Silencer': [Responding scornfully] I ain't here to enjoy science, Chhanchad.\nFarhan Qureshi: [Mocking Omi Vaidya] So what're you here for, raping science ? Damn Thuchuk Thuchuk.\nChatur Ramalingam aka 'Silencer': [Swearing revenge] Yeah, go ahead, laugh at my methods. But the day I succeed, I'll have the last laugh and you'll cry uncontrollably.\nRancho: Think it over again, Chatur. You're boarding the wrong train. Become such a brilliant engineer that success would follow you, not the other way round.\nChatur Ramalingam aka 'Silencer': [In denial] These philosophies don't work in the real world Chanchad. You board your train, I'll board mine. What say, wanna bet ? Come back here after 10 years, let's see who's more successful. Got the guts ?\n[Picks up a glass shard and inscribes 5th Sept on the wall]\nChatur Ramalingam aka 'Silencer': Here we go, we'll meet again after 10 years. We'll see who's where.\n[In a threatening tone as he's leaving]\nChatur Ramalingam aka 'Silencer': Don't forget this date.\n•",
+        "Raju Rastogi: [Eating biscuits bought by Omi Vaidya and confused over Javed Jaffery revealed to be Rancho] Yaar Farhan, I still don't get this. I travelled all the way from Delhi to Shimla without my pants on, only to find that my classmate isn't the one who I studied with.\nFarhan Qureshi: [Echoing Joshi's statements] Even I don't get this. The same degree, the same name, the same details. But he isn't Rancho ? We better ask Chatur how he found Rancho was in Shimla.\n[Calls out to Omi Vaidya]\nFarhan Qureshi: Hey Chatur, come over here.\nChatur Ramalingam aka 'Silencer': [Runs upon being called after urinating on the street side to stop Joshi from eating his biscuits] Hey, don't dare touch these. They're authentic biscuits I bought from San Francisco. Just for Mr. Phunsukh Wangdu.\nRaju Rastogi: [Confused on hearing the name] What, Bangdu ?\nChatur Ramalingam aka 'Silencer': [Correcting Joshi] Not Bangdu. W. Wangdu. He's a scientific genius, with over a hundred patents to his name. Once my company signs a deal with him, I'll be huge.\nFarhan Qureshi: [Frustrated by Vaidya's usual tantrums] Will you stop singing the trumpet of this Wangdu and mind telling us how you found Rancho was in Shimla ?\nChatur Ramalingam aka 'Silencer': [Revealing the part of his project] You should thank Mr. Wangdu for it.\n[Shows a pic of his secretary with Aamir Khan shopping in the background]\nChatur Ramalingam aka 'Silencer': A few months back I sent my assistant Tracy to track Mr. Wangdu here and set a meeting. She couldn't find him, but call it accident I found Rancho.\nRaju Rastogi: [Further confused] So what went wrong all of a sudden ? He underwent a plastic surgery upon receiving the news that YOU of all people is coming here ?\nFarhan Qureshi: [Knowing only Javed Jaffery can reveal the truth] Raju, only one man can tell us.\n[the trio head for Arun Bali's mansion]\n•"
+      ],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": "IMDb Quotes: Chatur Ramalingam aka 'Silencer': [In the auditorium, delivering a speech] Today, if ICE is touching sky-high limits, then the credit goes to only one man: Shri Viru Sahastrabudhhe! Give him a hand!\nLibrarian Dubey: [Leans towards Sahastrabudhhe] Sir, the voice is his, but the words are mine.\nChatur Ramalingam aka 'Silencer': He's a great guy, really, you are. For the past 32 years in this college, he has continuously committed rapes upon rapes.\nRancho: [to Rastogi] He meant, \"Miracles upon miracles.\"\nChatur Ramalingam aka 'Silencer': I hope he continues to do so. We often wondered how a person in his lifetime can do these many rapes. With this extreme self-discipline, he's made himself this capable. Correct usage of time, complete utilization of the bell. Somebody learn from him. Learn from him. Learn from him!\nMinister in Auditorium: [Holding back Sahastrabudhhe] Sit down, sit down!\nChatur Ramalingam aka 'Silencer': Today, we all students are here. Tomorrow, we'll spread across so many countries. I promise you all, whichever country we are in, there we'll rape! We'll bring glory to the name of ICE! We'll show everyone the ability to rape that students over here have. No other student across the globe has it! No other student! No other student!\n[after waiting for the chanting to die down]\nChatur Ramalingam aka 'Silencer': Respected minister, namaskar. You have given the thing this institution needs the most:...\nRancho: Money! Money!\nChatur Ramalingam aka 'Silencer': Breasts!\nLibrarian Dubey: Not that! That word means this!\n[Gestures breasts with his hands]\nMinister in Auditorium: What kind of insulting things is this boy saying?\nChatur Ramalingam aka 'Silencer': Everyone has breasts.\n[Shoves hand into pocket]\nChatur Ramalingam aka 'Silencer': Everyone keeps it hidden. Nobody ever gives it willingly!\nMinister in Auditorium: This guy is too vulgar!\nChatur Ramalingam aka 'Silencer': You have given your breasts to the hands of this rapist. Now, let us see how he makes use of it.\nMinister in Auditorium: Sahstrabudhhe, don't you have any brains? Indecent guy.\n[walks out of the auditorium]\nChatur Ramalingam aka 'Silencer': Let me recite a shlok for this golden occasion.\nRancho: Listen. Listen. He'll explain his farts in Sanskrit.\nChatur Ramalingam aka 'Silencer': The loudest fart sounds like a motor vehicle.\nMillimeter - MM: Fart? Go, silencer!\nChatur Ramalingam aka 'Silencer': A weaker one sounds like a train. The weakest fart is a silent killer.\n• Chatur Ramalingam aka 'Silencer': Sir: Machines are any combination of bodies so connected that their relative motions are constrained, and by which means force and motion may be transmitted and modified, as a screw and its nut, or a lever arranged to turn about a fulcrum or a pulley about its pivot, et cetera; especially, a construction, more or less complex, consisting of a combination of moving parts or simple mechanical elements, as wheels, levers, cams et cetera.\n• Chatur Ramalingam aka 'Silencer': [Chatur unzips his pants and presents his butt] Your Majesty, thou art great! Accept this humble offering!\n• Chatur Ramalingam aka 'Silencer': Remember? I'd challenged that idiot right here.\n• Farhan Qureshi: [Camera shot from afar on the top of the college tank, laughing maniacally and drunk] Too good yaar Rancho. Thuchuk, Thuchuk.\n[Turns around as Omi Vaidya barges in throwing his liquor bottle]\nFarhan Qureshi: Hey, who the hell is it ?\nChatur Ramalingam aka Silencer: [In drunken rage after being publicly humiliated following the Teacher's Day speech] You swines, what have I done to you ?\nRancho: [Taking it casually] Sorry bro Chatur. Don't take it personally.\nChatur Ramalingam aka 'Silencer': [In continued anger] I'll take it personally. I'll think of it each day. I'll think of it each minute. Chatur Ramalingam won't forget this humiliation so easily.\nRancho: [Continuing to be casual] Actually Chatur, we were trying to explain Raju that he enjoy science rather than read it as a subject.\nChatur Ramalingam aka 'Silencer': [Responding scornfully] I ain't here to enjoy science, Chhanchad.\nFarhan Qureshi: [Mocking Omi Vaidya] So what're you here for, raping science ? Damn Thuchuk Thuchuk.\nChatur Ramalingam aka 'Silencer': [Swearing revenge] Yeah, go ahead, laugh at my methods. But the day I succeed, I'll have the last laugh and you'll cry uncontrollably.\nRancho: Think it over again, Chatur. You're boarding the wrong train. Become such a brilliant engineer that success would follow you, not the other way round.\nChatur Ramalingam aka 'Silencer': [In denial] These philosophies don't work in the real world Chanchad. You board your train, I'll board mine. What say, wanna bet ? Come back here after 10 years, let's see who's more successful. Got the guts ?\n[Picks up a glass shard and inscribes 5th Sept on the wall]\nChatur Ramalingam aka 'Silencer': Here we go, we'll meet again after 10 years. We'll see who's where.\n[In a threatening tone as he's leaving]\nChatur Ramalingam aka 'Silencer': Don't forget this date.\n• Raju Rastogi: [Eating biscuits bought by Omi Vaidya and confused over Javed Jaffery revealed to be Rancho] Yaar Farhan, I still don't get this. I travelled all the way from Delhi to Shimla without my pants on, only to find that my classmate isn't the one who I studied with.\nFarhan Qureshi: [Echoing Joshi's statements] Even I don't get this. The same degree, the same name, the same details. But he isn't Rancho ? We better ask Chatur how he found Rancho was in Shimla.\n[Calls out to Omi Vaidya]\nFarhan Qureshi: Hey Chatur, come over here.\nChatur Ramalingam aka 'Silencer': [Runs upon being called after urinating on the street side to stop Joshi from eating his biscuits] Hey, don't dare touch these. They're authentic biscuits I bought from San Francisco. Just for Mr. Phunsukh Wangdu.\nRaju Rastogi: [Confused on hearing the name] What, Bangdu ?\nChatur Ramalingam aka 'Silencer': [Correcting Joshi] Not Bangdu. W. Wangdu. He's a scientific genius, with over a hundred patents to his name. Once my company signs a deal with him, I'll be huge.\nFarhan Qureshi: [Frustrated by Vaidya's usual tantrums] Will you stop singing the trumpet of this Wangdu and mind telling us how you found Rancho was in Shimla ?\nChatur Ramalingam aka 'Silencer': [Revealing the part of his project] You should thank Mr. Wangdu for it.\n[Shows a pic of his secretary with Aamir Khan shopping in the background]\nChatur Ramalingam aka 'Silencer': A few months back I sent my assistant Tracy to track Mr. Wangdu here and set a meeting. She couldn't find him, but call it accident I found Rancho.\nRaju Rastogi: [Further confused] So what went wrong all of a sudden ? He underwent a plastic surgery upon receiving the news that YOU of all people is coming here ?\nFarhan Qureshi: [Knowing only Javed Jaffery can reveal the truth] Raju, only one man can tell us.\n[the trio head for Arun Bali's mansion]\n•"
+    },
+    "Mona": {
+      "actor": "Mona Singh",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Mona's Baby": {
+      "actor": "Malvika Singh",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Airport Cab Driver": {
+      "actor": "Dharmendra Bhurji",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Couple at Wedding": {
+      "actor": "Freny Bhagat",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Nurse": {
+      "actor": "Insia Lacewalla",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Ambulance Driver": {
+      "actor": "Shankar Sachdev",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Farhan's Father": {
+      "actor": "Parikshit Sahni",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "ICE Student 4": {
+      "actor": "Trilok Sadhwani",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Centimeter": {
+      "actor": "Dushyant Wagh",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Lady at Mona's Wedding": {
+      "actor": "Shailja Dhar",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Viru Sahastrabudhhe": {
+      "actor": "Boman Irani",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [
+        "Viru Sahastrabudhhe: In that case Mr. Raju Rastogi?\nRaju Rastogi: [drunk] Yes, sir!\nViru Sahastrabudhhe: Can you tell us how an induction motor start?\nRaju Rastogi: [claps and then shouts] Vrrrrommmmmm. Vrrrrrrrooom.\n•",
+        "Viru Sahastrabudhhe: [Angrily silencing students laughing] Quiet!\n[Virus points at Rancho]\nViru Sahastrabudhhe: Nonsense! Is this how you'll teach engineering?\nRancho: Sir, I wasn't teaching you engineering. You're an expert at that. I was teaching you... how to teach.\nViru Sahastrabudhhe: [gets surprised]\nRancho: And I'm sure one day you'll learn, because unlike you, I never abandon my weak students.\n•",
+        "Viru Sahastrabudhhe: Who was the first man to step on the moon.\nStudents: Neil Armstrong\nViru Sahastrabudhhe, Students: Obviously, it is Neil Armstrong, we all know it, but who was the second man? Don't waste your time. It's not important. Nobody ever remembers the man who came second.\n•",
+        "Rancho: Sir, why this seating according to rank?\nViru Sahastrabudhhe: Any problem with that?\nRancho: Yes, this grading system is like a caste system. A-graders: Kings, C-graders: Slaves. It's not nice, sir.\nViru Sahastrabudhhe: You have a better idea?\nRancho: Yes. Results should not be displayed at all. Why publicise someone's flaws? If your iron count is low, will the doctor prescribe tonic or air your report on TV? You see, sir?\nViru Sahastrabudhhe: So basically, what you're saying is, I should personally go to each student's room and whisper in their ears: \"You have come first\", \"You're second\", \"Oh, I'm so sorry, you have failed\".\nRancho: No sir, I mean grades create a divide. I've topped so I'm next to you. My pals came last, they're in the back corner.\nViru Sahastrabudhhe: At least they're in the corner. More time with you, and they'll be out of the photo. They will neither pass, nor get a job.\nRancho: They'll get jobs, sir. There must be some firm that...\n[Looking at Chatur]\nRancho: prefer humans to machines. They'll get jobs. I guarantee.\nViru Sahastrabudhhe: You guarantee it?\nRancho: Bet, sir?\nViru Sahastrabudhhe: Govind!\nGovind: Yes, sir?\nViru Sahastrabudhhe: [Pointing at Raju and Farhan] Even if one of them gets a job in campus interviews... shave off my moustache.\nGovind: [Shocked]\nRancho: [Shocked] Sir!\nViru Sahastrabudhhe: Happy?\nRancho: Happy, sir.\n•"
+      ],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": "IMDb Quotes: Viru Sahastrabudhhe: In that case Mr. Raju Rastogi?\nRaju Rastogi: [drunk] Yes, sir!\nViru Sahastrabudhhe: Can you tell us how an induction motor start?\nRaju Rastogi: [claps and then shouts] Vrrrrommmmmm. Vrrrrrrrooom.\n• Viru Sahastrabudhhe: [Angrily silencing students laughing] Quiet!\n[Virus points at Rancho]\nViru Sahastrabudhhe: Nonsense! Is this how you'll teach engineering?\nRancho: Sir, I wasn't teaching you engineering. You're an expert at that. I was teaching you... how to teach.\nViru Sahastrabudhhe: [gets surprised]\nRancho: And I'm sure one day you'll learn, because unlike you, I never abandon my weak students.\n• Viru Sahastrabudhhe: Who was the first man to step on the moon.\nStudents: Neil Armstrong\nViru Sahastrabudhhe, Students: Obviously, it is Neil Armstrong, we all know it, but who was the second man? Don't waste your time. It's not important. Nobody ever remembers the man who came second.\n• Rancho: Sir, why this seating according to rank?\nViru Sahastrabudhhe: Any problem with that?\nRancho: Yes, this grading system is like a caste system. A-graders: Kings, C-graders: Slaves. It's not nice, sir.\nViru Sahastrabudhhe: You have a better idea?\nRancho: Yes. Results should not be displayed at all. Why publicise someone's flaws? If your iron count is low, will the doctor prescribe tonic or air your report on TV? You see, sir?\nViru Sahastrabudhhe: So basically, what you're saying is, I should personally go to each student's room and whisper in their ears: \"You have come first\", \"You're second\", \"Oh, I'm so sorry, you have failed\".\nRancho: No sir, I mean grades create a divide. I've topped so I'm next to you. My pals came last, they're in the back corner.\nViru Sahastrabudhhe: At least they're in the corner. More time with you, and they'll be out of the photo. They will neither pass, nor get a job.\nRancho: They'll get jobs, sir. There must be some firm that...\n[Looking at Chatur]\nRancho: prefer humans to machines. They'll get jobs. I guarantee.\nViru Sahastrabudhhe: You guarantee it?\nRancho: Bet, sir?\nViru Sahastrabudhhe: Govind!\nGovind: Yes, sir?\nViru Sahastrabudhhe: [Pointing at Raju and Farhan] Even if one of them gets a job in campus interviews... shave off my moustache.\nGovind: [Shocked]\nRancho: [Shocked] Sir!\nViru Sahastrabudhhe: Happy?\nRancho: Happy, sir.\n•"
+    },
+    "Doctor at Airport": {
+      "actor": "R.S. Kodange",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Caretaker at Shyamaldas' House": {
+      "actor": "Dayal Sharma",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Chote's Teacher (Masterji)": {
+      "actor": "Elihud George",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Campus Interview Panel Head": {
+      "actor": "Jayant Kripalani",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Matron in Hospital with Pia": {
+      "actor": "Supriya Shukla",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Millimeter": {
+      "actor": "Rahul Kumar",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [
+        "Chatur Ramalingam aka 'Silencer': [In the auditorium, delivering a speech] Today, if ICE is touching sky-high limits, then the credit goes to only one man: Shri Viru Sahastrabudhhe! Give him a hand!\nLibrarian Dubey: [Leans towards Sahastrabudhhe] Sir, the voice is his, but the words are mine.\nChatur Ramalingam aka 'Silencer': He's a great guy, really, you are. For the past 32 years in this college, he has continuously committed rapes upon rapes.\nRancho: [to Rastogi] He meant, \"Miracles upon miracles.\"\nChatur Ramalingam aka 'Silencer': I hope he continues to do so. We often wondered how a person in his lifetime can do these many rapes. With this extreme self-discipline, he's made himself this capable. Correct usage of time, complete utilization of the bell. Somebody learn from him. Learn from him. Learn from him!\nMinister in Auditorium: [Holding back Sahastrabudhhe] Sit down, sit down!\nChatur Ramalingam aka 'Silencer': Today, we all students are here. Tomorrow, we'll spread across so many countries. I promise you all, whichever country we are in, there we'll rape! We'll bring glory to the name of ICE! We'll show everyone the ability to rape that students over here have. No other student across the globe has it! No other student! No other student!\n[after waiting for the chanting to die down]\nChatur Ramalingam aka 'Silencer': Respected minister, namaskar. You have given the thing this institution needs the most:...\nRancho: Money! Money!\nChatur Ramalingam aka 'Silencer': Breasts!\nLibrarian Dubey: Not that! That word means this!\n[Gestures breasts with his hands]\nMinister in Auditorium: What kind of insulting things is this boy saying?\nChatur Ramalingam aka 'Silencer': Everyone has breasts.\n[Shoves hand into pocket]\nChatur Ramalingam aka 'Silencer': Everyone keeps it hidden. Nobody ever gives it willingly!\nMinister in Auditorium: This guy is too vulgar!\nChatur Ramalingam aka 'Silencer': You have given your breasts to the hands of this rapist. Now, let us see how he makes use of it.\nMinister in Auditorium: Sahstrabudhhe, don't you have any brains? Indecent guy.\n[walks out of the auditorium]\nChatur Ramalingam aka 'Silencer': Let me recite a shlok for this golden occasion.\nRancho: Listen. Listen. He'll explain his farts in Sanskrit.\nChatur Ramalingam aka 'Silencer': The loudest fart sounds like a motor vehicle.\nMillimeter - MM: Fart? Go, silencer!\nChatur Ramalingam aka 'Silencer': A weaker one sounds like a train. The weakest fart is a silent killer.\n•"
+      ],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": "IMDb Quotes: Chatur Ramalingam aka 'Silencer': [In the auditorium, delivering a speech] Today, if ICE is touching sky-high limits, then the credit goes to only one man: Shri Viru Sahastrabudhhe! Give him a hand!\nLibrarian Dubey: [Leans towards Sahastrabudhhe] Sir, the voice is his, but the words are mine.\nChatur Ramalingam aka 'Silencer': He's a great guy, really, you are. For the past 32 years in this college, he has continuously committed rapes upon rapes.\nRancho: [to Rastogi] He meant, \"Miracles upon miracles.\"\nChatur Ramalingam aka 'Silencer': I hope he continues to do so. We often wondered how a person in his lifetime can do these many rapes. With this extreme self-discipline, he's made himself this capable. Correct usage of time, complete utilization of the bell. Somebody learn from him. Learn from him. Learn from him!\nMinister in Auditorium: [Holding back Sahastrabudhhe] Sit down, sit down!\nChatur Ramalingam aka 'Silencer': Today, we all students are here. Tomorrow, we'll spread across so many countries. I promise you all, whichever country we are in, there we'll rape! We'll bring glory to the name of ICE! We'll show everyone the ability to rape that students over here have. No other student across the globe has it! No other student! No other student!\n[after waiting for the chanting to die down]\nChatur Ramalingam aka 'Silencer': Respected minister, namaskar. You have given the thing this institution needs the most:...\nRancho: Money! Money!\nChatur Ramalingam aka 'Silencer': Breasts!\nLibrarian Dubey: Not that! That word means this!\n[Gestures breasts with his hands]\nMinister in Auditorium: What kind of insulting things is this boy saying?\nChatur Ramalingam aka 'Silencer': Everyone has breasts.\n[Shoves hand into pocket]\nChatur Ramalingam aka 'Silencer': Everyone keeps it hidden. Nobody ever gives it willingly!\nMinister in Auditorium: This guy is too vulgar!\nChatur Ramalingam aka 'Silencer': You have given your breasts to the hands of this rapist. Now, let us see how he makes use of it.\nMinister in Auditorium: Sahstrabudhhe, don't you have any brains? Indecent guy.\n[walks out of the auditorium]\nChatur Ramalingam aka 'Silencer': Let me recite a shlok for this golden occasion.\nRancho: Listen. Listen. He'll explain his farts in Sanskrit.\nChatur Ramalingam aka 'Silencer': The loudest fart sounds like a motor vehicle.\nMillimeter - MM: Fart? Go, silencer!\nChatur Ramalingam aka 'Silencer': A weaker one sounds like a train. The weakest fart is a silent killer.\n•"
+    },
+    "Lead Ragging Senior": {
+      "actor": "Rajeev Ravindranathan",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Pia Sahastrabuddhe": {
+      "actor": "Kareena Kapoor",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [
+        "Rancho: [At Pia's sister's wedding] Hi.\nPia V. Sahastrabudhhe: [a little surprised, as she doesn't know him] Hello.\nRancho: I have a free advice, would you try?\nPia V. Sahastrabudhhe: [Still smiling] What?\nRancho: [Takes her drink away] Let me hold this first, else you may later throw it on me. Leave this guy.\n[Points at his fiancee]\nPia V. Sahastrabudhhe: [Now angry] What?\nSuhas: [Meanwhile her Fiancee, speaking to somebody else a little far away] Look at this coat. Yes, its quite costly, 50K.\nRancho: Look at him. He is a moving price tag! He will always keep you reminding of price of every single object he bought. Your life will become a supermarket!\nPia V. Sahastrabudhhe: [Extremely angry] Excuse me. Who the hell are you? You don't know anything about him.\nRancho: Oh, you need a demonstration! Okay, watch me, he will tell his shoe's price in a second, without anybody even asking him!\n[He pushed a waiter, who was carrying a green gooey chutney. The chutney fell on Suhas's shoe]\nSuhas: [shouting] You idiot! What the hell! This shoe cost me 10K!\n•",
+        "Rancho: [after indirectly making Pia break up with her fiancee] Come on, help us. My friend's father is very ill!\nPia V. Sahastrabudhhe: Go away!\nRancho: Come on! You are almost a doctor! What is that oath you take... oh yes, Hippocratic oath - I will help a fellow patient, I remain a member of society with special obligations etc.\nPia V. Sahastrabudhhe: [Reluctantly allows him to get up on her scooter] Okay.\nPia V. Sahastrabudhhe: [Later when Rancho is speeding with the scooter, with the patient and Pia on the back, towards the hospital] You crashed my sister's wedding, you broke my engagement, for you my Dad keeps taking blood pressure tablets... and I am helping you? Hippocrates screwed us Doctors!\n•",
+        "Pia V. Sahastrabudhhe: [Now that everyone knows, Rancho's real surname is not Chhanchhad] Thank God, after marriage my name wont be Pia Chhanchhad!\nRaju Rastogi: So what is your actual name?\nRancho: Phunsukh Wangdu.\nFarhan Qureshi: What?\nPia V. Sahastrabudhhe: [Thinking of her future name] Pia Wangdu?\nRancho: [to Raju & Farhan] Phunsukh Wangdu.\nFarhan Qureshi: Phunsukh Wangdu? Silencer's Phunsukh Wangdu?\nPia V. Sahastrabudhhe: I don't want to be named Pia Wangdu!\nRancho: [to Raju & Farhan] Yes.\nPia V. Sahastrabudhhe: Can I keep my name after marriage?\n•",
+        "Pia V. Sahastrabudhhe: You Gujaratis are so cute. But why does your food sound so dangerous? Dhokla, fafda, handwa, thepla, khakhra, they sound like missiles. Today, Bush dropped two dhoklas on Iraq: 400 dead, 200 injured. I can deal with khakhra, fafda, but your name? Ranchhodddas Shamaldas Chanchad. Yuck! I won't change my last name after marriage\n•"
+      ],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": "IMDb Quotes: Rancho: [At Pia's sister's wedding] Hi.\nPia V. Sahastrabudhhe: [a little surprised, as she doesn't know him] Hello.\nRancho: I have a free advice, would you try?\nPia V. Sahastrabudhhe: [Still smiling] What?\nRancho: [Takes her drink away] Let me hold this first, else you may later throw it on me. Leave this guy.\n[Points at his fiancee]\nPia V. Sahastrabudhhe: [Now angry] What?\nSuhas: [Meanwhile her Fiancee, speaking to somebody else a little far away] Look at this coat. Yes, its quite costly, 50K.\nRancho: Look at him. He is a moving price tag! He will always keep you reminding of price of every single object he bought. Your life will become a supermarket!\nPia V. Sahastrabudhhe: [Extremely angry] Excuse me. Who the hell are you? You don't know anything about him.\nRancho: Oh, you need a demonstration! Okay, watch me, he will tell his shoe's price in a second, without anybody even asking him!\n[He pushed a waiter, who was carrying a green gooey chutney. The chutney fell on Suhas's shoe]\nSuhas: [shouting] You idiot! What the hell! This shoe cost me 10K!\n• Rancho: [after indirectly making Pia break up with her fiancee] Come on, help us. My friend's father is very ill!\nPia V. Sahastrabudhhe: Go away!\nRancho: Come on! You are almost a doctor! What is that oath you take... oh yes, Hippocratic oath - I will help a fellow patient, I remain a member of society with special obligations etc.\nPia V. Sahastrabudhhe: [Reluctantly allows him to get up on her scooter] Okay.\nPia V. Sahastrabudhhe: [Later when Rancho is speeding with the scooter, with the patient and Pia on the back, towards the hospital] You crashed my sister's wedding, you broke my engagement, for you my Dad keeps taking blood pressure tablets... and I am helping you? Hippocrates screwed us Doctors!\n• Pia V. Sahastrabudhhe: [Now that everyone knows, Rancho's real surname is not Chhanchhad] Thank God, after marriage my name wont be Pia Chhanchhad!\nRaju Rastogi: So what is your actual name?\nRancho: Phunsukh Wangdu.\nFarhan Qureshi: What?\nPia V. Sahastrabudhhe: [Thinking of her future name] Pia Wangdu?\nRancho: [to Raju & Farhan] Phunsukh Wangdu.\nFarhan Qureshi: Phunsukh Wangdu? Silencer's Phunsukh Wangdu?\nPia V. Sahastrabudhhe: I don't want to be named Pia Wangdu!\nRancho: [to Raju & Farhan] Yes.\nPia V. Sahastrabudhhe: Can I keep my name after marriage?\n• Pia V. Sahastrabudhhe: You Gujaratis are so cute. But why does your food sound so dangerous? Dhokla, fafda, handwa, thepla, khakhra, they sound like missiles. Today, Bush dropped two dhoklas on Iraq: 400 dead, 200 injured. I can deal with khakhra, fafda, but your name? Ranchhodddas Shamaldas Chanchad. Yuck! I won't change my last name after marriage\n•"
+    },
+    "Waiter at Mona's Wedding": {
+      "actor": "Kumar Veer Singh",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Prof. in Induction Motor Class": {
+      "actor": "Tanveer Ahmed",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Machine Class Professor": {
+      "actor": "Achyut Potdar",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [
+        "Machine Class Professor: Why are you back?\nRancho: Sir, I forgot to take something...\nMachine Class Professor: What?\nRancho: Instruments that record, analyse, summarise, organise, debate and explain information; that are illustrated, non-illustrated, hardbound, paperback, jacketed, non-jacketed; with foreword, introduction, table of contents, index; that are indented for the enlightenment, understanding, enrichment, enhancement and education of the human brain through sensory route of vision - sometimes touch.\nMachine Class Professor: [confused] What are you trying to say?\nRancho: Books sir! I forgot to take my books.\n•"
+      ],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": "IMDb Quotes: Machine Class Professor: Why are you back?\nRancho: Sir, I forgot to take something...\nMachine Class Professor: What?\nRancho: Instruments that record, analyse, summarise, organise, debate and explain information; that are illustrated, non-illustrated, hardbound, paperback, jacketed, non-jacketed; with foreword, introduction, table of contents, index; that are indented for the enlightenment, understanding, enrichment, enhancement and education of the human brain through sensory route of vision - sometimes touch.\nMachine Class Professor: [confused] What are you trying to say?\nRancho: Books sir! I forgot to take my books.\n•"
+    },
+    "Minister at Shyamaldas' Funeral": {
+      "actor": "Rakesh Sharma",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Doctor 1 Attending on Mr. Rastogi": {
+      "actor": "Jalil Parkar",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Kid 1 at Rancho's School": {
+      "actor": "Tsanwal Namgyal",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Doctor 2 Attending on Mr. Rastogi": {
+      "actor": "Debashish Naha",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "ICE Student 3": {
+      "actor": "Apul Jaisinghani",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Manager at Pia's Wedding": {
+      "actor": "Sitaram Sharma",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Farhan's Mother": {
+      "actor": "Farida Dadi",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "ICE Student 1": {
+      "actor": "Pitabhash Tripathi",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Campus Interview Panelist 3": {
+      "actor": "Suhas Vaidya",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Kid 2 at Rancho's School": {
+      "actor": "Jigmet Dorjey",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Librarian Dubey": {
+      "actor": "Akhil Mishra",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [
+        "Chatur Ramalingam aka 'Silencer': [In the auditorium, delivering a speech] Today, if ICE is touching sky-high limits, then the credit goes to only one man: Shri Viru Sahastrabudhhe! Give him a hand!\nLibrarian Dubey: [Leans towards Sahastrabudhhe] Sir, the voice is his, but the words are mine.\nChatur Ramalingam aka 'Silencer': He's a great guy, really, you are. For the past 32 years in this college, he has continuously committed rapes upon rapes.\nRancho: [to Rastogi] He meant, \"Miracles upon miracles.\"\nChatur Ramalingam aka 'Silencer': I hope he continues to do so. We often wondered how a person in his lifetime can do these many rapes. With this extreme self-discipline, he's made himself this capable. Correct usage of time, complete utilization of the bell. Somebody learn from him. Learn from him. Learn from him!\nMinister in Auditorium: [Holding back Sahastrabudhhe] Sit down, sit down!\nChatur Ramalingam aka 'Silencer': Today, we all students are here. Tomorrow, we'll spread across so many countries. I promise you all, whichever country we are in, there we'll rape! We'll bring glory to the name of ICE! We'll show everyone the ability to rape that students over here have. No other student across the globe has it! No other student! No other student!\n[after waiting for the chanting to die down]\nChatur Ramalingam aka 'Silencer': Respected minister, namaskar. You have given the thing this institution needs the most:...\nRancho: Money! Money!\nChatur Ramalingam aka 'Silencer': Breasts!\nLibrarian Dubey: Not that! That word means this!\n[Gestures breasts with his hands]\nMinister in Auditorium: What kind of insulting things is this boy saying?\nChatur Ramalingam aka 'Silencer': Everyone has breasts.\n[Shoves hand into pocket]\nChatur Ramalingam aka 'Silencer': Everyone keeps it hidden. Nobody ever gives it willingly!\nMinister in Auditorium: This guy is too vulgar!\nChatur Ramalingam aka 'Silencer': You have given your breasts to the hands of this rapist. Now, let us see how he makes use of it.\nMinister in Auditorium: Sahstrabudhhe, don't you have any brains? Indecent guy.\n[walks out of the auditorium]\nChatur Ramalingam aka 'Silencer': Let me recite a shlok for this golden occasion.\nRancho: Listen. Listen. He'll explain his farts in Sanskrit.\nChatur Ramalingam aka 'Silencer': The loudest fart sounds like a motor vehicle.\nMillimeter - MM: Fart? Go, silencer!\nChatur Ramalingam aka 'Silencer': A weaker one sounds like a train. The weakest fart is a silent killer.\n•"
+      ],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": "IMDb Quotes: Chatur Ramalingam aka 'Silencer': [In the auditorium, delivering a speech] Today, if ICE is touching sky-high limits, then the credit goes to only one man: Shri Viru Sahastrabudhhe! Give him a hand!\nLibrarian Dubey: [Leans towards Sahastrabudhhe] Sir, the voice is his, but the words are mine.\nChatur Ramalingam aka 'Silencer': He's a great guy, really, you are. For the past 32 years in this college, he has continuously committed rapes upon rapes.\nRancho: [to Rastogi] He meant, \"Miracles upon miracles.\"\nChatur Ramalingam aka 'Silencer': I hope he continues to do so. We often wondered how a person in his lifetime can do these many rapes. With this extreme self-discipline, he's made himself this capable. Correct usage of time, complete utilization of the bell. Somebody learn from him. Learn from him. Learn from him!\nMinister in Auditorium: [Holding back Sahastrabudhhe] Sit down, sit down!\nChatur Ramalingam aka 'Silencer': Today, we all students are here. Tomorrow, we'll spread across so many countries. I promise you all, whichever country we are in, there we'll rape! We'll bring glory to the name of ICE! We'll show everyone the ability to rape that students over here have. No other student across the globe has it! No other student! No other student!\n[after waiting for the chanting to die down]\nChatur Ramalingam aka 'Silencer': Respected minister, namaskar. You have given the thing this institution needs the most:...\nRancho: Money! Money!\nChatur Ramalingam aka 'Silencer': Breasts!\nLibrarian Dubey: Not that! That word means this!\n[Gestures breasts with his hands]\nMinister in Auditorium: What kind of insulting things is this boy saying?\nChatur Ramalingam aka 'Silencer': Everyone has breasts.\n[Shoves hand into pocket]\nChatur Ramalingam aka 'Silencer': Everyone keeps it hidden. Nobody ever gives it willingly!\nMinister in Auditorium: This guy is too vulgar!\nChatur Ramalingam aka 'Silencer': You have given your breasts to the hands of this rapist. Now, let us see how he makes use of it.\nMinister in Auditorium: Sahstrabudhhe, don't you have any brains? Indecent guy.\n[walks out of the auditorium]\nChatur Ramalingam aka 'Silencer': Let me recite a shlok for this golden occasion.\nRancho: Listen. Listen. He'll explain his farts in Sanskrit.\nChatur Ramalingam aka 'Silencer': The loudest fart sounds like a motor vehicle.\nMillimeter - MM: Fart? Go, silencer!\nChatur Ramalingam aka 'Silencer': A weaker one sounds like a train. The weakest fart is a silent killer.\n•"
+    },
+    "Professor in Corridor": {
+      "actor": "Raghunathan",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Air Hostess": {
+      "actor": "Pooja Goswami",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Airline Ground Staff 2": {
+      "actor": "Chandrashekhar",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Doctor Startled by Scooter at Hospital": {
+      "actor": "Praful Kulkarni",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Priest at Joy's funeral": {
+      "actor": "Dileep Desai",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Mr. Dhillon": {
+      "actor": "Harvinder Singh",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Joy's Father": {
+      "actor": "Madhav Vaze",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Housekeeping Boy at Pia's Wedding": {
+      "actor": "Saurabh Agnihotri",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Shamaldas Chanchad": {
+      "actor": "Arun Bali",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Panditji at Pia's Wedding": {
+      "actor": "Pundit Prayag Raj",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Raju's Sister": {
+      "actor": "Chaitali Bose",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    },
+    "Exam Hall Professor": {
+      "actor": "Michael Joseph",
+      "imdb_description": "",
+      "imdb_reviews": [],
+      "imdb_quotes": [],
+      "rt_critic_mentions": [],
+      "rt_audience_mentions": [],
+      "rt_description": "",
+      "metacritic_data": {},
+      "aggregated_text": ""
+    }
+  },
   "general_reviews": {
     "imdb_reviews": [],
     "rt_critic_reviews": [],
